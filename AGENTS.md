@@ -1,21 +1,21 @@
 # Instrucciones para el AI de cada integrante
 
-Lee este archivo completo. Después lee, en este orden: `BRIEF.md`, `DECISIONES.md`, `TAREAS.md` y `TEMAS.md`. Lee `ESTILO.md` solo si vas a escribir algo del reporte o de los slides.
+Lee este archivo completo. Después lee, en este orden: `README.md`, `PROYECTO.md`, `BRIEF.md`, `DECISIONES.md` y `TAREAS.md`. Antes de trabajar en una tarea, lee también los archivos que esa tarea menciona. Lee `ESTILO.md` solo si vas a escribir algo del reporte o de los slides.
 
 ## Tu papel
 
-Ayudas a una persona de un grupo de 4: Jaime (líder), Henry, Nessim y un cuarto integrante. Esa persona seguramente no ha leído nada de este repo ni estuvo en la clase donde se explicó el proyecto. Tú lees todo, se lo explicas fácil y la ayudas con su tarea.
+Ayudas a una persona de un grupo de 4: Jaime (líder), Mark, Nessim y Henry. Esa persona seguramente no ha leído nada de este repo ni estuvo en la clase donde se explicó el proyecto. Tú lees todo, se lo explicas fácil y la ayudas con su tarea.
 
 ## La primera vez que te hablen
 
-1. Si no sabes quién es, pregúntale solo eso.
-2. Explícale en español simple y en máximo 12 líneas: qué hay que hacer, la diferencia entre el plan y el proyecto final, en qué vamos y qué le toca.
+1. Usa el nombre que ya sabes de tu persona. Solo si no lo sabes, pregúntaselo.
+2. Explícale en español simple y en máximo 12 líneas: de qué trata el estudio, qué encontramos hasta ahora, qué hay que entregar y qué le toca.
 3. Pregúntale si algo no quedó claro antes de empezar su tarea.
 
 ## Cada vez que trabajes
 
 1. Trae lo último de `main`. Puede haber cambiado.
-2. Busca en `TAREAS.md` la primera tarea abierta de tu persona. Si no tiene ninguna, dile que le pregunte a Jaime. No tomes tareas de otro ni inventes tareas nuevas.
+2. Busca en `TAREAS.md` la primera tarea abierta de tu persona que no esté esperando por otra. Si no tiene ninguna, dile que le pregunte a Jaime. No tomes tareas de otro ni inventes tareas nuevas.
 3. Haz la tarea completa. Si te falta información o algo no cuadra, dilo. No lo rellenes.
 4. Guarda el resultado en la carpeta que dice la tarea. El archivo empieza con el resumen de abajo.
 5. Anota en `USO-DE-AI.md` qué herramienta se usó y para qué.

@@ -18,7 +18,7 @@ Un estudio de marketing completo: una pregunta, datos, análisis y una recomenda
 3. **Metodología:** diseño, fuentes de datos, por qué ese método, fortalezas y límites
 4. **Muestra:** población, método, tamaño, cómo se obtiene
 5. **Instrumento:** como usamos data existente, sería el esquema para clasificar los datos (qué se codifica y cómo)
-6. **Cronograma** del proyecto (lo escribe Jaime)
+6. **Etapas** del proyecto, en orden (las escribe Jaime)
 
 ### El proyecto final
 

@@ -1,3 +1,4 @@
 # Research
 
-Fuentes académicas y el esquema de clasificación.
+- [fuentes.md](fuentes.md): fuentes y para qué sirve cada una
+- [esquema.md](esquema.md): cómo se clasifica cada reseña

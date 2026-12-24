@@ -1,0 +1,109 @@
+{
+  "filas_originales": 1278681,
+  "resenas_unicas": 1267368,
+  "rango": [
+    "2023-07-25",
+    "2026-12-23"
+  ],
+  "resenas_en_periodo": 954666,
+  "con_5_palabras": 263314,
+  "limpias": 260002,
+  "repetidas_por_mes": {
+    "2025-04": 102,
+    "2025-06": 64,
+    "2026-08": 3146
+  },
+  "agosto_2026": {
+    "total": 3302,
+    "repetidas": 3146,
+    "repetidas_1_estrella": 3146,
+    "repetidas_con_ads": 324,
+    "estrellas_con": 1.1,
+    "estrellas_sin": 3.11,
+    "quedan": 156
+  },
+  "sin_repetidas": {
+    "antes": {
+      "resenas": 188965,
+      "estrellas": 4.23,
+      "bajas": 27251,
+      "ads": 376,
+      "bajas_con_ads": 72,
+      "pct_bajas_con_ads": 0.26
+    },
+    "despues": {
+      "resenas": 71037,
+      "estrellas": 4.19,
+      "bajas": 11172,
+      "ads": 175,
+      "bajas_con_ads": 62,
+      "pct_bajas_con_ads": 0.55
+    },
+    "chi_ads_en_bajas": {
+      "chi2": 19.3,
+      "p": 1.1326833097537694e-05,
+      "phi": 0.022
+    },
+    "chi_bajas_en_ads": {
+      "chi2": 17.2,
+      "p": 3.371557304975769e-05,
+      "phi": 0.177
+    }
+  },
+  "con_repetidas": {
+    "antes": {
+      "resenas": 189131,
+      "estrellas": 4.24,
+      "bajas": 27259,
+      "ads": 376,
+      "bajas_con_ads": 72,
+      "pct_bajas_con_ads": 0.26
+    },
+    "despues": {
+      "resenas": 74183,
+      "estrellas": 4.06,
+      "bajas": 14318,
+      "ads": 499,
+      "bajas_con_ads": 386,
+      "pct_bajas_con_ads": 2.7
+    },
+    "chi_ads_en_bajas": {
+      "chi2": 509.5,
+      "p": 7.958932539599803e-113,
+      "phi": 0.111
+    },
+    "chi_bajas_en_ads": {
+      "chi2": 291.2,
+      "p": 2.6907793735912147e-65,
+      "phi": 0.577
+    }
+  },
+  "sin_repetidas_ni_polemica_marzo": {
+    "antes": {
+      "resenas": 188965,
+      "estrellas": 4.23,
+      "bajas": 27251,
+      "ads": 376,
+      "bajas_con_ads": 72,
+      "pct_bajas_con_ads": 0.26
+    },
+    "despues": {
+      "resenas": 70409,
+      "estrellas": 4.2,
+      "bajas": 10861,
+      "ads": 172,
+      "bajas_con_ads": 61,
+      "pct_bajas_con_ads": 0.56
+    },
+    "chi_ads_en_bajas": {
+      "chi2": 19.8,
+      "p": 8.799457173256952e-06,
+      "phi": 0.023
+    },
+    "chi_bajas_en_ads": {
+      "chi2": 17.1,
+      "p": 3.5581598478833844e-05,
+      "phi": 0.177
+    }
+  }
+}
