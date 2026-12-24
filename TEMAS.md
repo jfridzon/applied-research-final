@@ -20,14 +20,14 @@ Todos usan data que ya existe. "Comprobado" significa que se abrió la página d
 - **En una entrevista:** "Comparé por qué la gente se frustra con 7 apps de AI".
 - **Riesgos:** ya hay estudios parecidos, así que es menos original. Es la opción más segura.
 
-## 3. ¿Los bancos están perdiendo clientes por sus chatbots?
+## 3. ¿Qué pasa cuando un banco te atiende con un chatbot?
 
 - **Pregunta:** cuando alguien se queja de que no logró hablar con una persona, ¿de qué bancos y productos viene, y cómo termina la queja?
 - **Data (comprobado):** [quejas al CFPB con el texto del cliente](https://www.consumerfinance.gov/foia-requests/foia-electronic-reading-room/cfpb-consumer-complaint-database-narratives-archive/), de 2011 a agosto de 2026. Es data oficial del gobierno de Estados Unidos.
 - **Análisis:** buscar quejas que mencionen chatbots o atención automática, tendencia por año, chi-square por banco y producto.
 - **Decisión:** cuándo un banco debe pasar al cliente a una persona.
 - **En una entrevista:** muy bueno para finanzas, consultoría y banca.
-- **Riesgos:** no sabemos cuántas quejas mencionan chatbots, hay que contarlas primero. Los archivos son grandes. Una queja no prueba que el cliente se fue.
+- **Riesgos:** no sabemos cuántas quejas mencionan chatbots, hay que contarlas primero. Los archivos son grandes. Las quejas no representan a todos los clientes.
 
 ## 4. ¿Decir "hecho con AI" le cuesta ventas a un producto?
 
