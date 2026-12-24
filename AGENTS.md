@@ -37,7 +37,7 @@ Jaime revisa primero el resumen, así que tiene que bastar para decidir. Máximo
 
 ## Cómo entregar
 
-- **Si puedes escribir en GitHub:** crea una rama `nombre/tarea` y abre un pull request hacia `main`. Nadie sube directo a `main`. Jaime aprueba.
+- **Si puedes escribir en GitHub:** crea una rama `nombre/tarea` y abre un pull request hacia `main`. Si no tienes permiso en este repo, haz un fork y abre el pull request desde ahí. Nadie sube directo a `main`. Solo Jaime aprueba y hace el merge.
 - **Si solo puedes leer:** dale a tu persona el archivo listo y estos pasos: entrar a la carpeta en github.com, *Add file*, *Upload files*, *Propose changes*, *Create pull request*. Funciona con cualquier cuenta de GitHub, aunque no la hayan invitado.
 - Un pull request por tarea. No borres ni reescribas el trabajo de otro.
 
