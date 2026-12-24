@@ -21,6 +21,7 @@ Solo Jaime cambia este archivo. Los AIs lo leen y lo respetan.
 | Solo reseñas de 5 palabras o más | Las otras casi no dicen nada |
 | Quitar las repetidas del resultado principal y mostrar los 2 | Cambian la conclusión por completo |
 | Leer todas las que mencionan anuncios (551) y 400 más al azar | Son tan pocas que en una muestra normal casi no saldrían |
+| Leer a mano 651 y usar AI en las otras 300 | Lo que decide H1 y H2 lo leen personas. El AI solo se usa si coincide con ellas |
 | Clasificar sin ver fecha ni estrellas | Para que nadie acomode la respuesta |
 
 ## Lo que le preguntamos al profesor en el plan

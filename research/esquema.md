@@ -2,14 +2,27 @@
 
 Es el instrumento del estudio. Se clasifica en inglés porque así va en el reporte.
 
-## Pasos
+## Pasos para clasificar a mano (Mark y Nessim)
 
 1. Copia `data/para-clasificar.csv` a `analisis/clasificacion/tu-nombre.csv` y deja solo los números que te tocan en `TAREAS.md`.
 2. Agrega estas columnas: `ads`, `pays`, `complaint`, `emotion`, `action`, `notes`.
 3. Lee la reseña y pon 1 valor en cada columna, menos en `notes`, que es opcional.
-4. **No abras `data/clave.csv`.** Si sabes la fecha o las estrellas, ya no eres neutral.
+4. Al terminar, corre `analisis/revisar_clasificacion.py` para ver si falta algo.
+5. **No abras `data/clave.csv`.** Si sabes la fecha o las estrellas, ya no eres neutral.
 
 **Qué puede hacer tu AI:** explicarte las reglas, traducir, mostrarte las reseñas de 20 en 20 y guardar tus respuestas. **El código lo decides tú.** El plan le dice al profesor que se hace a mano, así que tiene que ser verdad.
+
+## Clasificación con AI
+
+Un AI clasifica las 951 con las mismas reglas y se compara con lo hecho a mano. En el reporte se dice que lo hizo un AI. Sus códigos solo se usan en las 300 que nadie leyó (id 652 a 951).
+
+1. Lee cada reseña y decide por lo que significa. **No uses un script con palabras clave**, que es justo el error que queremos corregir.
+2. Ve en bloques de 25 y guarda después de cada bloque.
+3. Usa las mismas columnas y agrega `quote`: de 2 a 8 palabras copiadas exactamente de la reseña, las que más pesaron en `ads` o en `complaint`.
+4. No abras `data/clave.csv` ni los archivos de `clasificacion/` de otras personas.
+5. Haz la segunda vuelta en un chat nuevo, sin ver la primera. Si no son iguales, no las arregles: esa diferencia es un resultado.
+6. Corre `python analisis/revisar_clasificacion.py analisis/clasificacion/ai_1.csv 1-951`, y lo mismo con `ai_2.csv`. Corrige hasta que diga BIEN.
+7. Anota el modelo exacto en `USO-DE-AI.md`.
 
 ## Valores
 

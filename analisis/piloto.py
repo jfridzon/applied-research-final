@@ -95,7 +95,8 @@ sin_ads = limpia[limpia.baja & ~limpia.ads]
 s = pd.concat([limpia[limpia.ads].assign(grupo="menciona anuncios"),
                sin_ads[~sin_ads.despues].sample(200, random_state=2621).assign(grupo="baja al azar"),
                sin_ads[sin_ads.despues].sample(200, random_state=2621).assign(grupo="baja al azar")])
-s = s.sample(frac=1, random_state=2621).reset_index(drop=True)
+# orden al azar dentro de cada grupo: 1-551 mencionan anuncios, 552-951 bajas al azar
+s = s.sample(frac=1, random_state=2621).sort_values("grupo", ascending=False, kind="stable").reset_index(drop=True)
 s.insert(0, "id", range(1, len(s) + 1))
 s["texto"] = (s["content"].str.replace(r"\S+@\S+", "[correo]", regex=True)
               .str.replace(r"https?://\S+|www\.\S+", "[link]", regex=True)

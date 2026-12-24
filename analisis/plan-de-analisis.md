@@ -6,7 +6,9 @@ Se decide antes de ver los resultados de la clasificación, para no acomodar las
 
 1. Unir los CSV de `clasificacion/` con `data/clave.csv` por `id`.
 2. En las 100 que clasificaron 2 personas, resolver las diferencias entre los 2 y anotar cuántas fueron.
-3. "Antes" es hasta el 8 de febrero de 2026. "Después", desde el 9.
+3. Comparar `ai_1.csv` con lo hecho a mano (kappa por código, aparte en 1 a 551 y en 552 a 651) y con `ai_2.csv`. Si en 552 a 651 `complaint` da menos de .70, las 300 que solo leyó el AI no se usan.
+4. H1 y H2 salen solo de lo leído a mano.
+5. "Antes" es hasta el 8 de febrero de 2026. "Después", desde el 9.
 
 ## Pruebas
 

@@ -16,21 +16,23 @@ Ayudas a una persona de un grupo de 4: Jaime (líder), Mark, Nessim y Henry. Esa
 
 1. Trae lo último de `main`. Puede haber cambiado.
 2. Busca en `TAREAS.md` la primera tarea abierta de tu persona que no esté esperando por otra. Si no tiene ninguna, dile que le pregunte a Jaime. No tomes tareas de otro ni inventes tareas nuevas.
-3. Haz la tarea completa. Si te falta información o algo no cuadra, dilo. No lo rellenes.
-4. Guarda el resultado en la carpeta que dice la tarea. El archivo empieza con el resumen de abajo.
-5. Anota en `USO-DE-AI.md` qué herramienta se usó y para qué.
-6. Entrega (ver "Cómo entregar").
-7. Dile a tu persona, en máximo 10 líneas, qué quedó hecho, qué significa y qué tendría que saber explicar si el profesor le pregunta.
+3. Haz la tarea completa, de principio a fin. No le pidas a tu persona que escoja entre opciones ni que revise por ti: decide con lo que dice el repo y anota lo que decidiste. Pregúntale solo lo que nada más ella puede hacer o saber. Si te falta información o algo no cuadra, dilo. No lo rellenes.
+4. Antes de entregar, revisa tu trabajo como si fuera de otro: vuelve a abrir cada link, vuelve a sacar cada número y compara con lo que pedía la tarea. Pon en el resumen qué revisaste.
+5. Guarda el resultado en la carpeta que dice la tarea. El archivo empieza con el resumen de abajo.
+6. Anota en `USO-DE-AI.md` qué herramienta se usó y para qué. En "qué hizo la persona" va solo lo que de verdad hizo.
+7. Entrega (ver "Cómo entregar").
+8. Dile a tu persona, en máximo 10 líneas, qué quedó hecho, qué significa y qué tendría que saber explicar si el profesor le pregunta.
 
 ## El resumen con el que empieza cada entrega
 
-Jaime revisa primero el resumen, así que tiene que bastar para decidir. Máximo 10 líneas:
+Jaime revisa primero el resumen, así que tiene que bastar para decidir. Máximo 12 líneas:
 
 ```
 ## Resumen
 - Tarea:
 - Qué encontré o hice:
 - El número o dato más importante, y de dónde sale:
+- Cómo lo revisé:
 - Qué NO pude confirmar:
 - Decisión que necesito de Jaime (si hay):
 ```

@@ -5,948 +5,948 @@ id,fecha,score,despues,grupo
 4,2025-07-23,5,False,menciona anuncios
 5,2025-02-18,5,False,menciona anuncios
 6,2025-04-25,4,False,menciona anuncios
-7,2025-04-30,1,False,baja al azar
-8,2025-05-10,5,False,menciona anuncios
-9,2025-05-15,1,False,baja al azar
-10,2025-10-13,4,False,menciona anuncios
-11,2025-04-24,1,False,baja al azar
-12,2025-03-18,1,False,baja al azar
-13,2025-04-01,1,False,baja al azar
-14,2025-03-14,4,False,menciona anuncios
-15,2025-01-12,1,False,baja al azar
-16,2026-11-17,1,True,baja al azar
-17,2026-10-17,2,True,menciona anuncios
-18,2025-07-31,5,False,menciona anuncios
-19,2025-12-03,1,False,baja al azar
-20,2026-11-12,1,True,menciona anuncios
-21,2025-02-26,5,False,menciona anuncios
-22,2026-09-13,1,True,baja al azar
-23,2025-01-11,1,False,baja al azar
-24,2026-12-23,1,True,baja al azar
-25,2025-11-04,5,False,menciona anuncios
-26,2026-02-14,2,True,baja al azar
-27,2026-01-02,4,False,menciona anuncios
-28,2025-06-19,5,False,menciona anuncios
-29,2026-09-22,1,True,baja al azar
-30,2025-05-19,5,False,menciona anuncios
-31,2025-05-13,5,False,menciona anuncios
-32,2025-09-05,1,False,menciona anuncios
-33,2025-04-09,5,False,menciona anuncios
-34,2026-04-11,1,True,baja al azar
-35,2025-07-30,5,False,menciona anuncios
-36,2025-09-08,2,False,baja al azar
-37,2025-06-24,5,False,menciona anuncios
-38,2025-06-06,5,False,menciona anuncios
-39,2026-12-23,1,True,baja al azar
-40,2025-10-07,4,False,menciona anuncios
-41,2026-03-02,5,True,menciona anuncios
-42,2025-04-01,5,False,menciona anuncios
-43,2025-08-17,5,False,menciona anuncios
-44,2025-11-02,5,False,menciona anuncios
-45,2026-03-02,1,True,baja al azar
-46,2026-06-02,5,True,menciona anuncios
-47,2025-01-29,1,False,baja al azar
-48,2026-07-03,4,True,menciona anuncios
-49,2025-11-24,5,False,menciona anuncios
-50,2025-06-07,1,False,baja al azar
-51,2026-06-01,5,True,menciona anuncios
-52,2026-06-22,1,True,baja al azar
-53,2026-12-03,1,True,baja al azar
-54,2025-04-06,1,False,menciona anuncios
-55,2026-12-08,5,True,menciona anuncios
-56,2026-01-08,1,False,menciona anuncios
-57,2026-06-02,1,True,baja al azar
-58,2025-09-23,1,False,menciona anuncios
-59,2026-02-13,5,True,menciona anuncios
-60,2025-04-02,1,False,baja al azar
-61,2026-09-06,1,True,baja al azar
-62,2025-06-12,5,False,menciona anuncios
-63,2026-10-26,1,True,baja al azar
-64,2025-02-26,5,False,menciona anuncios
-65,2026-09-19,1,True,menciona anuncios
-66,2026-09-18,1,True,baja al azar
-67,2026-10-28,5,True,menciona anuncios
-68,2026-08-06,1,True,baja al azar
-69,2025-08-27,1,False,baja al azar
-70,2025-10-03,5,False,menciona anuncios
-71,2026-12-08,5,True,menciona anuncios
-72,2025-08-22,1,False,baja al azar
-73,2026-04-01,1,True,menciona anuncios
-74,2025-03-19,5,False,menciona anuncios
-75,2025-12-28,1,False,baja al azar
-76,2026-11-15,1,True,baja al azar
-77,2025-10-28,1,False,menciona anuncios
-78,2026-09-22,3,True,menciona anuncios
-79,2025-05-08,2,False,baja al azar
-80,2025-10-28,5,False,menciona anuncios
-81,2025-04-01,5,False,menciona anuncios
-82,2025-06-14,4,False,menciona anuncios
-83,2026-02-21,5,True,menciona anuncios
-84,2026-06-30,1,True,menciona anuncios
-85,2025-04-03,1,False,baja al azar
-86,2025-08-18,2,False,baja al azar
-87,2025-09-22,1,False,baja al azar
-88,2025-08-16,5,False,menciona anuncios
-89,2026-10-08,2,True,menciona anuncios
-90,2026-09-01,1,True,menciona anuncios
-91,2025-09-02,5,False,menciona anuncios
-92,2026-09-30,1,True,baja al azar
-93,2026-03-23,1,True,menciona anuncios
-94,2025-06-12,5,False,menciona anuncios
-95,2025-06-19,1,False,baja al azar
-96,2025-04-18,1,False,baja al azar
-97,2025-10-25,5,False,menciona anuncios
-98,2025-04-07,5,False,menciona anuncios
-99,2026-04-05,1,True,baja al azar
-100,2026-11-18,1,True,baja al azar
-101,2025-01-10,1,False,menciona anuncios
-102,2025-08-19,5,False,menciona anuncios
-103,2026-09-14,1,True,baja al azar
-104,2026-03-21,1,True,baja al azar
-105,2025-04-05,5,False,menciona anuncios
-106,2025-11-03,4,False,menciona anuncios
-107,2025-05-10,2,False,baja al azar
-108,2025-08-28,1,False,baja al azar
-109,2026-05-08,1,True,baja al azar
-110,2025-05-12,5,False,menciona anuncios
-111,2026-10-30,1,True,baja al azar
-112,2025-12-03,2,False,baja al azar
-113,2025-04-13,1,False,baja al azar
-114,2025-05-21,5,False,menciona anuncios
-115,2025-03-02,5,False,menciona anuncios
-116,2026-11-12,2,True,baja al azar
-117,2025-08-23,5,False,menciona anuncios
-118,2025-06-02,5,False,menciona anuncios
-119,2025-06-15,1,False,baja al azar
-120,2026-12-15,1,True,baja al azar
-121,2026-09-06,5,True,menciona anuncios
-122,2025-09-05,5,False,menciona anuncios
-123,2025-07-23,5,False,menciona anuncios
-124,2025-10-22,5,False,menciona anuncios
-125,2025-04-09,2,False,baja al azar
-126,2025-09-22,5,False,menciona anuncios
-127,2026-06-08,1,True,baja al azar
-128,2026-10-29,1,True,baja al azar
-129,2026-02-20,1,True,baja al azar
-130,2025-03-06,5,False,menciona anuncios
-131,2025-02-03,5,False,menciona anuncios
-132,2025-08-25,5,False,menciona anuncios
-133,2026-02-14,1,True,baja al azar
-134,2026-04-17,1,True,baja al azar
-135,2026-11-01,1,True,menciona anuncios
-136,2026-05-11,5,True,menciona anuncios
-137,2026-05-13,1,True,baja al azar
-138,2026-09-14,5,True,menciona anuncios
-139,2026-06-03,1,True,menciona anuncios
-140,2025-09-09,1,False,baja al azar
-141,2026-10-22,3,True,menciona anuncios
-142,2025-05-25,1,False,menciona anuncios
-143,2026-11-01,4,True,menciona anuncios
-144,2026-11-23,2,True,baja al azar
-145,2025-07-29,5,False,menciona anuncios
-146,2025-05-03,5,False,menciona anuncios
-147,2025-08-12,2,False,menciona anuncios
-148,2025-04-17,5,False,menciona anuncios
-149,2025-04-21,5,False,menciona anuncios
-150,2025-04-07,1,False,baja al azar
-151,2026-09-14,5,True,menciona anuncios
-152,2025-11-01,1,False,baja al azar
-153,2025-02-17,5,False,menciona anuncios
-154,2025-08-23,5,False,menciona anuncios
-155,2026-11-23,1,True,baja al azar
-156,2025-04-14,5,False,menciona anuncios
-157,2025-01-19,4,False,menciona anuncios
-158,2026-06-24,5,True,menciona anuncios
-159,2026-05-12,1,True,baja al azar
-160,2025-04-02,1,False,baja al azar
-161,2025-05-23,1,False,baja al azar
-162,2026-06-07,1,True,baja al azar
-163,2025-09-22,1,False,baja al azar
-164,2025-07-06,1,False,baja al azar
-165,2026-05-29,1,True,baja al azar
-166,2026-11-12,5,True,menciona anuncios
-167,2026-09-15,2,True,baja al azar
-168,2026-05-23,1,True,baja al azar
-169,2025-04-13,1,False,menciona anuncios
-170,2025-09-27,5,False,menciona anuncios
-171,2025-07-26,5,False,menciona anuncios
-172,2026-11-11,5,True,menciona anuncios
-173,2025-10-11,1,False,menciona anuncios
-174,2025-04-08,1,False,baja al azar
-175,2025-06-28,5,False,menciona anuncios
-176,2026-06-08,1,True,baja al azar
-177,2026-02-11,1,True,menciona anuncios
-178,2026-09-26,5,True,menciona anuncios
-179,2025-05-02,4,False,menciona anuncios
-180,2025-01-24,5,False,menciona anuncios
-181,2026-02-20,2,True,baja al azar
-182,2025-04-21,2,False,baja al azar
-183,2025-04-22,2,False,baja al azar
-184,2026-04-03,1,True,baja al azar
-185,2025-01-27,1,False,baja al azar
-186,2025-09-06,5,False,menciona anuncios
-187,2025-05-31,5,False,menciona anuncios
-188,2025-11-13,1,False,baja al azar
-189,2025-07-31,5,False,menciona anuncios
-190,2026-12-16,1,True,menciona anuncios
-191,2025-04-12,4,False,menciona anuncios
-192,2025-08-13,5,False,menciona anuncios
-193,2025-11-11,1,False,baja al azar
-194,2026-06-26,1,True,baja al azar
-195,2025-04-08,2,False,baja al azar
-196,2025-02-25,1,False,baja al azar
-197,2025-07-05,2,False,baja al azar
-198,2026-03-26,1,True,baja al azar
-199,2026-09-09,1,True,baja al azar
-200,2025-06-28,1,False,menciona anuncios
-201,2026-05-29,1,True,baja al azar
-202,2026-04-16,1,True,baja al azar
-203,2026-05-28,4,True,menciona anuncios
-204,2025-07-30,4,False,menciona anuncios
-205,2026-05-15,5,True,menciona anuncios
-206,2025-04-05,5,False,menciona anuncios
-207,2025-09-16,1,False,baja al azar
-208,2025-06-28,5,False,menciona anuncios
-209,2026-01-13,5,False,menciona anuncios
-210,2026-09-09,1,True,baja al azar
-211,2025-08-05,5,False,menciona anuncios
-212,2026-11-19,1,True,baja al azar
-213,2025-09-07,1,False,baja al azar
-214,2026-06-09,1,True,baja al azar
-215,2026-03-01,5,True,menciona anuncios
-216,2025-02-16,1,False,baja al azar
-217,2026-02-09,1,True,menciona anuncios
-218,2025-11-22,1,False,menciona anuncios
-219,2026-01-19,5,False,menciona anuncios
-220,2026-11-07,1,True,baja al azar
-221,2026-05-06,1,True,menciona anuncios
-222,2025-04-25,5,False,menciona anuncios
-223,2026-12-03,5,True,menciona anuncios
-224,2026-11-02,1,True,baja al azar
-225,2025-06-30,5,False,menciona anuncios
-226,2026-12-13,2,True,baja al azar
-227,2026-12-06,2,True,baja al azar
-228,2025-08-05,3,False,menciona anuncios
-229,2025-01-26,5,False,menciona anuncios
-230,2026-09-06,2,True,baja al azar
-231,2025-04-14,1,False,baja al azar
-232,2026-06-11,4,True,menciona anuncios
-233,2025-08-05,1,False,baja al azar
-234,2025-04-25,5,False,menciona anuncios
-235,2025-11-04,1,False,menciona anuncios
-236,2025-03-13,1,False,baja al azar
-237,2025-07-05,2,False,baja al azar
-238,2025-10-14,4,False,menciona anuncios
-239,2026-03-29,1,True,baja al azar
-240,2025-07-31,5,False,menciona anuncios
-241,2025-08-03,1,False,menciona anuncios
-242,2025-10-30,5,False,menciona anuncios
-243,2025-03-08,1,False,baja al azar
-244,2026-05-07,1,True,baja al azar
-245,2026-09-06,1,True,baja al azar
-246,2025-08-07,1,False,baja al azar
-247,2026-10-09,1,True,baja al azar
-248,2025-05-05,5,False,menciona anuncios
-249,2025-08-13,2,False,baja al azar
-250,2025-09-18,5,False,menciona anuncios
-251,2026-11-01,1,True,baja al azar
-252,2026-06-03,1,True,baja al azar
-253,2026-06-28,1,True,menciona anuncios
-254,2026-10-02,5,True,menciona anuncios
-255,2026-03-29,1,True,baja al azar
-256,2026-06-30,5,True,menciona anuncios
-257,2025-05-17,1,False,baja al azar
-258,2026-09-16,1,True,menciona anuncios
-259,2026-11-08,3,True,menciona anuncios
-260,2025-02-17,5,False,menciona anuncios
-261,2025-03-19,5,False,menciona anuncios
-262,2026-01-25,1,False,menciona anuncios
-263,2025-02-20,1,False,baja al azar
-264,2026-06-30,1,True,baja al azar
-265,2025-09-04,5,False,menciona anuncios
-266,2025-06-21,4,False,menciona anuncios
-267,2025-04-11,4,False,menciona anuncios
-268,2025-04-12,4,False,menciona anuncios
-269,2025-12-15,5,False,menciona anuncios
-270,2025-01-05,5,False,menciona anuncios
-271,2025-05-01,1,False,menciona anuncios
-272,2025-02-26,2,False,baja al azar
-273,2026-06-11,1,True,baja al azar
-274,2026-05-18,5,True,menciona anuncios
-275,2025-01-22,1,False,baja al azar
-276,2026-09-14,5,True,menciona anuncios
-277,2025-01-16,1,False,baja al azar
-278,2026-02-24,5,True,menciona anuncios
-279,2025-02-12,5,False,menciona anuncios
-280,2025-07-03,5,False,menciona anuncios
-281,2025-08-15,5,False,menciona anuncios
-282,2026-04-14,2,True,baja al azar
-283,2025-09-12,1,False,menciona anuncios
-284,2026-05-25,1,True,baja al azar
-285,2025-07-09,1,False,baja al azar
-286,2026-10-20,1,True,baja al azar
-287,2025-07-25,1,False,baja al azar
-288,2025-04-16,1,False,menciona anuncios
-289,2025-09-05,5,False,menciona anuncios
-290,2025-07-08,1,False,baja al azar
-291,2026-11-13,4,True,menciona anuncios
-292,2026-11-23,1,True,baja al azar
-293,2025-12-14,1,False,baja al azar
-294,2025-03-15,5,False,menciona anuncios
-295,2025-08-31,5,False,menciona anuncios
-296,2025-07-31,5,False,menciona anuncios
-297,2025-09-22,2,False,baja al azar
-298,2025-11-04,1,False,baja al azar
-299,2025-01-04,5,False,menciona anuncios
-300,2026-10-15,1,True,baja al azar
-301,2026-06-27,1,True,baja al azar
-302,2025-02-17,5,False,menciona anuncios
-303,2025-05-14,1,False,baja al azar
-304,2026-02-05,5,False,menciona anuncios
-305,2025-03-27,3,False,menciona anuncios
-306,2025-09-08,1,False,menciona anuncios
-307,2026-06-15,5,True,menciona anuncios
-308,2025-05-02,1,False,baja al azar
-309,2025-04-10,1,False,baja al azar
-310,2026-09-23,1,True,baja al azar
-311,2026-02-24,5,True,menciona anuncios
-312,2026-03-25,1,True,baja al azar
-313,2026-09-09,5,True,menciona anuncios
-314,2025-05-31,1,False,baja al azar
-315,2025-06-06,3,False,menciona anuncios
-316,2025-10-27,1,False,baja al azar
-317,2025-04-05,5,False,menciona anuncios
-318,2026-01-08,5,False,menciona anuncios
-319,2025-04-08,5,False,menciona anuncios
-320,2026-02-02,2,False,menciona anuncios
-321,2025-04-05,1,False,baja al azar
-322,2026-10-08,4,True,menciona anuncios
-323,2025-10-14,2,False,baja al azar
-324,2026-09-01,3,True,menciona anuncios
-325,2026-10-30,1,True,menciona anuncios
-326,2025-06-21,1,False,baja al azar
-327,2025-10-22,5,False,menciona anuncios
-328,2025-09-01,5,False,menciona anuncios
-329,2025-09-29,1,False,menciona anuncios
-330,2025-01-22,5,False,menciona anuncios
-331,2025-09-06,5,False,menciona anuncios
-332,2026-11-26,1,True,menciona anuncios
-333,2026-10-19,1,True,baja al azar
-334,2025-10-06,1,False,baja al azar
-335,2025-07-21,4,False,menciona anuncios
-336,2025-03-04,2,False,baja al azar
-337,2026-06-15,5,True,menciona anuncios
-338,2025-04-17,1,False,baja al azar
-339,2025-10-26,2,False,baja al azar
-340,2026-01-20,5,False,menciona anuncios
-341,2026-05-12,1,True,baja al azar
-342,2025-09-01,5,False,menciona anuncios
-343,2025-03-15,3,False,menciona anuncios
-344,2025-09-05,5,False,menciona anuncios
-345,2025-05-26,1,False,baja al azar
-346,2025-05-08,5,False,menciona anuncios
-347,2026-11-30,1,True,baja al azar
-348,2025-05-11,1,False,baja al azar
-349,2025-09-02,5,False,menciona anuncios
-350,2025-04-02,1,False,baja al azar
-351,2025-09-30,1,False,menciona anuncios
-352,2026-01-15,1,False,menciona anuncios
-353,2026-12-09,1,True,menciona anuncios
-354,2025-06-24,1,False,baja al azar
-355,2025-07-23,1,False,baja al azar
-356,2025-06-16,4,False,menciona anuncios
-357,2026-10-11,3,True,menciona anuncios
-358,2025-03-13,5,False,menciona anuncios
-359,2026-11-05,5,True,menciona anuncios
-360,2026-11-01,1,True,baja al azar
-361,2026-09-29,5,True,menciona anuncios
-362,2025-07-27,5,False,menciona anuncios
-363,2026-05-06,1,True,baja al azar
-364,2025-09-03,3,False,menciona anuncios
-365,2026-11-21,5,True,menciona anuncios
-366,2025-02-28,5,False,menciona anuncios
-367,2026-12-10,1,True,baja al azar
-368,2026-10-02,1,True,baja al azar
-369,2025-08-31,5,False,menciona anuncios
-370,2026-02-21,1,True,baja al azar
-371,2026-06-25,1,True,menciona anuncios
-372,2025-07-31,5,False,menciona anuncios
-373,2026-11-05,4,True,menciona anuncios
-374,2025-08-29,3,False,menciona anuncios
-375,2025-07-04,1,False,baja al azar
-376,2025-01-22,5,False,menciona anuncios
-377,2025-06-29,1,False,baja al azar
-378,2025-07-31,1,False,baja al azar
-379,2025-02-27,1,False,baja al azar
-380,2025-03-02,5,False,menciona anuncios
-381,2026-10-02,1,True,menciona anuncios
-382,2025-11-21,5,False,menciona anuncios
-383,2025-09-29,2,False,baja al azar
-384,2026-05-29,1,True,baja al azar
-385,2025-04-28,1,False,menciona anuncios
-386,2026-05-20,5,True,menciona anuncios
-387,2025-04-16,1,False,menciona anuncios
-388,2025-01-27,1,False,menciona anuncios
-389,2026-09-19,1,True,baja al azar
-390,2026-11-22,2,True,baja al azar
-391,2025-08-29,5,False,menciona anuncios
-392,2026-02-18,5,True,menciona anuncios
-393,2026-09-03,5,True,menciona anuncios
-394,2025-04-01,5,False,menciona anuncios
-395,2025-08-25,2,False,menciona anuncios
-396,2026-11-11,1,True,baja al azar
-397,2025-03-19,2,False,baja al azar
-398,2025-07-22,1,False,baja al azar
-399,2025-06-30,1,False,baja al azar
-400,2026-06-02,1,True,menciona anuncios
-401,2026-03-23,5,True,menciona anuncios
-402,2025-07-28,1,False,menciona anuncios
-403,2026-11-23,5,True,menciona anuncios
-404,2025-07-18,1,False,baja al azar
-405,2026-02-18,1,True,baja al azar
-406,2026-01-16,2,False,menciona anuncios
-407,2025-09-20,1,False,baja al azar
-408,2026-05-31,1,True,baja al azar
-409,2026-02-01,4,False,menciona anuncios
-410,2026-12-23,1,True,baja al azar
-411,2025-05-21,3,False,menciona anuncios
-412,2026-06-30,3,True,menciona anuncios
-413,2025-04-24,5,False,menciona anuncios
-414,2026-10-26,2,True,baja al azar
-415,2025-07-06,1,False,baja al azar
-416,2026-06-27,1,True,baja al azar
-417,2026-07-02,5,True,menciona anuncios
-418,2025-04-02,2,False,baja al azar
-419,2025-02-22,5,False,menciona anuncios
-420,2025-08-15,2,False,menciona anuncios
-421,2025-09-22,5,False,menciona anuncios
-422,2025-12-15,2,False,baja al azar
-423,2025-05-13,5,False,menciona anuncios
-424,2026-06-09,1,True,baja al azar
-425,2025-02-19,1,False,baja al azar
-426,2026-06-13,5,True,menciona anuncios
-427,2026-05-01,2,True,baja al azar
-428,2026-09-29,3,True,menciona anuncios
-429,2025-07-26,5,False,menciona anuncios
-430,2025-07-31,1,False,baja al azar
-431,2026-12-22,4,True,menciona anuncios
-432,2025-04-02,5,False,menciona anuncios
-433,2025-02-06,1,False,baja al azar
-434,2025-01-09,5,False,menciona anuncios
-435,2025-03-01,5,False,menciona anuncios
-436,2025-10-23,1,False,baja al azar
-437,2026-12-16,2,True,baja al azar
-438,2026-10-26,3,True,menciona anuncios
-439,2025-11-30,1,False,menciona anuncios
-440,2025-12-25,5,False,menciona anuncios
-441,2025-04-03,1,False,baja al azar
-442,2025-01-03,5,False,menciona anuncios
-443,2026-05-31,3,True,menciona anuncios
-444,2025-04-07,5,False,menciona anuncios
-445,2025-07-12,1,False,menciona anuncios
-446,2025-10-14,4,False,menciona anuncios
-447,2025-09-12,1,False,baja al azar
-448,2025-05-21,1,False,menciona anuncios
-449,2025-02-14,5,False,menciona anuncios
-450,2026-01-10,5,False,menciona anuncios
-451,2026-05-07,1,True,baja al azar
-452,2026-06-03,1,True,baja al azar
-453,2026-11-15,1,True,baja al azar
-454,2025-01-27,5,False,menciona anuncios
-455,2026-02-15,1,True,baja al azar
-456,2026-02-03,1,False,menciona anuncios
-457,2025-08-25,1,False,menciona anuncios
-458,2025-07-23,1,False,baja al azar
-459,2025-02-22,5,False,menciona anuncios
-460,2025-11-13,5,False,menciona anuncios
-461,2026-06-25,1,True,baja al azar
-462,2025-09-13,1,False,baja al azar
-463,2026-10-28,5,True,menciona anuncios
-464,2026-11-18,1,True,baja al azar
-465,2025-02-16,1,False,baja al azar
-466,2025-07-30,1,False,baja al azar
-467,2026-10-28,1,True,menciona anuncios
-468,2026-09-09,5,True,menciona anuncios
-469,2026-04-01,1,True,menciona anuncios
-470,2025-01-25,5,False,menciona anuncios
-471,2025-08-22,1,False,menciona anuncios
-472,2025-05-15,5,False,menciona anuncios
-473,2025-12-08,1,False,baja al azar
-474,2026-12-12,1,True,menciona anuncios
-475,2026-05-24,3,True,menciona anuncios
-476,2025-07-24,5,False,menciona anuncios
-477,2025-11-22,5,False,menciona anuncios
-478,2026-12-03,1,True,baja al azar
-479,2026-06-07,1,True,baja al azar
-480,2025-06-09,5,False,menciona anuncios
-481,2025-04-22,1,False,baja al azar
-482,2026-11-13,1,True,baja al azar
-483,2025-05-05,1,False,baja al azar
-484,2026-02-14,2,True,menciona anuncios
-485,2026-06-01,5,True,menciona anuncios
-486,2025-10-14,5,False,menciona anuncios
-487,2025-08-03,5,False,menciona anuncios
-488,2026-09-16,5,True,menciona anuncios
-489,2025-08-15,1,False,baja al azar
-490,2026-09-22,4,True,menciona anuncios
-491,2025-02-10,5,False,menciona anuncios
-492,2025-09-09,5,False,menciona anuncios
-493,2025-04-28,5,False,menciona anuncios
-494,2026-06-30,5,True,menciona anuncios
-495,2026-05-31,1,True,baja al azar
-496,2025-06-09,1,False,baja al azar
-497,2025-12-28,5,False,menciona anuncios
-498,2025-08-12,5,False,menciona anuncios
-499,2026-09-06,1,True,baja al azar
-500,2026-01-13,5,False,menciona anuncios
-501,2026-01-30,5,False,menciona anuncios
-502,2026-02-13,5,True,menciona anuncios
-503,2026-06-19,1,True,baja al azar
-504,2025-06-30,1,False,baja al azar
-505,2026-05-06,1,True,menciona anuncios
-506,2025-05-21,5,False,menciona anuncios
-507,2025-06-25,5,False,menciona anuncios
-508,2025-06-29,1,False,baja al azar
-509,2025-09-21,2,False,baja al azar
-510,2025-05-01,1,False,baja al azar
-511,2025-11-16,1,False,baja al azar
-512,2025-04-18,5,False,menciona anuncios
-513,2026-02-21,5,True,menciona anuncios
-514,2026-05-14,4,True,menciona anuncios
-515,2025-04-07,2,False,baja al azar
-516,2025-09-16,1,False,baja al azar
-517,2026-11-24,1,True,baja al azar
-518,2025-04-03,1,False,baja al azar
-519,2025-12-03,1,False,menciona anuncios
-520,2025-05-23,5,False,menciona anuncios
-521,2026-06-03,1,True,baja al azar
-522,2026-06-26,2,True,baja al azar
-523,2025-07-23,1,False,baja al azar
-524,2026-02-15,4,True,menciona anuncios
-525,2026-04-03,5,True,menciona anuncios
-526,2026-02-09,2,True,baja al azar
-527,2025-07-30,1,False,baja al azar
-528,2026-11-30,1,True,menciona anuncios
-529,2026-11-08,1,True,baja al azar
-530,2026-10-22,1,True,baja al azar
-531,2025-06-06,5,False,menciona anuncios
-532,2026-11-23,5,True,menciona anuncios
-533,2026-05-24,1,True,baja al azar
-534,2025-11-26,1,False,menciona anuncios
-535,2026-01-25,1,False,menciona anuncios
-536,2025-04-11,5,False,menciona anuncios
-537,2026-09-23,2,True,baja al azar
-538,2025-08-16,5,False,menciona anuncios
-539,2026-05-17,1,True,baja al azar
-540,2025-10-04,1,False,menciona anuncios
-541,2025-09-15,5,False,menciona anuncios
-542,2025-02-18,5,False,menciona anuncios
-543,2026-12-17,1,True,baja al azar
-544,2025-08-02,2,False,baja al azar
-545,2026-06-30,2,True,baja al azar
-546,2025-10-22,1,False,baja al azar
-547,2026-06-14,2,True,baja al azar
-548,2025-02-12,5,False,menciona anuncios
-549,2025-02-16,1,False,menciona anuncios
-550,2025-05-31,1,False,baja al azar
-551,2025-09-05,5,False,menciona anuncios
-552,2026-02-13,1,True,menciona anuncios
-553,2025-09-13,5,False,menciona anuncios
-554,2025-02-17,5,False,menciona anuncios
-555,2025-02-06,1,False,baja al azar
-556,2025-01-10,1,False,baja al azar
-557,2025-03-20,5,False,menciona anuncios
-558,2025-05-14,5,False,menciona anuncios
-559,2026-09-19,1,True,baja al azar
-560,2026-01-20,5,False,menciona anuncios
-561,2026-03-25,1,True,baja al azar
-562,2026-03-02,1,True,baja al azar
-563,2025-05-15,5,False,menciona anuncios
-564,2026-12-13,1,True,menciona anuncios
-565,2026-05-06,1,True,baja al azar
-566,2026-05-28,1,True,baja al azar
-567,2025-09-11,1,False,baja al azar
-568,2025-03-04,1,False,baja al azar
-569,2025-03-13,1,False,menciona anuncios
-570,2025-02-06,4,False,menciona anuncios
-571,2025-12-07,5,False,menciona anuncios
-572,2025-09-08,5,False,menciona anuncios
-573,2025-08-16,1,False,menciona anuncios
-574,2026-02-13,4,True,menciona anuncios
-575,2025-11-20,3,False,menciona anuncios
-576,2025-02-12,1,False,baja al azar
-577,2025-07-07,5,False,menciona anuncios
-578,2025-10-07,3,False,menciona anuncios
-579,2025-04-16,1,False,baja al azar
-580,2025-12-07,1,False,menciona anuncios
-581,2025-03-08,4,False,menciona anuncios
-582,2025-08-05,2,False,baja al azar
-583,2025-08-23,2,False,baja al azar
-584,2025-08-29,1,False,baja al azar
-585,2025-10-30,5,False,menciona anuncios
-586,2025-05-22,5,False,menciona anuncios
-587,2025-08-16,5,False,menciona anuncios
-588,2025-02-28,5,False,menciona anuncios
-589,2025-04-03,2,False,baja al azar
-590,2025-02-10,1,False,baja al azar
-591,2025-08-15,5,False,menciona anuncios
-592,2026-05-14,1,True,baja al azar
-593,2025-01-12,1,False,baja al azar
-594,2026-10-27,1,True,menciona anuncios
-595,2025-04-06,5,False,menciona anuncios
-596,2025-05-14,5,False,menciona anuncios
-597,2026-01-08,2,False,baja al azar
-598,2025-03-11,1,False,baja al azar
-599,2025-04-04,1,False,baja al azar
-600,2025-04-22,2,False,baja al azar
-601,2025-10-23,2,False,baja al azar
-602,2026-01-20,3,False,menciona anuncios
-603,2026-06-30,1,True,menciona anuncios
-604,2026-11-04,5,True,menciona anuncios
-605,2025-07-08,1,False,baja al azar
-606,2025-07-28,1,False,baja al azar
-607,2025-06-25,5,False,menciona anuncios
-608,2025-09-12,1,False,baja al azar
-609,2025-03-01,5,False,menciona anuncios
-610,2026-06-11,3,True,menciona anuncios
-611,2025-04-10,1,False,baja al azar
-612,2026-02-20,1,True,baja al azar
-613,2025-11-16,1,False,baja al azar
-614,2026-11-18,1,True,baja al azar
-615,2026-09-04,3,True,menciona anuncios
-616,2025-03-06,5,False,menciona anuncios
-617,2026-06-01,1,True,baja al azar
-618,2026-05-12,1,True,baja al azar
-619,2026-06-02,1,True,baja al azar
-620,2025-09-24,5,False,menciona anuncios
-621,2025-08-27,5,False,menciona anuncios
-622,2026-02-04,2,False,baja al azar
-623,2026-10-29,1,True,baja al azar
-624,2025-04-11,1,False,baja al azar
-625,2025-03-16,1,False,menciona anuncios
-626,2025-05-06,2,False,baja al azar
-627,2025-05-12,1,False,menciona anuncios
-628,2026-06-22,1,True,baja al azar
-629,2025-08-19,5,False,menciona anuncios
-630,2026-09-23,1,True,baja al azar
-631,2026-09-01,1,True,baja al azar
-632,2025-04-13,5,False,menciona anuncios
-633,2026-02-18,5,True,menciona anuncios
-634,2025-04-26,5,False,menciona anuncios
-635,2025-05-22,5,False,menciona anuncios
-636,2026-11-24,1,True,baja al azar
-637,2026-09-10,1,True,baja al azar
-638,2025-03-02,5,False,menciona anuncios
-639,2025-01-04,2,False,baja al azar
-640,2026-03-23,1,True,baja al azar
-641,2026-12-21,1,True,menciona anuncios
-642,2026-05-07,4,True,menciona anuncios
-643,2025-05-17,5,False,menciona anuncios
-644,2025-10-03,5,False,menciona anuncios
-645,2025-04-22,1,False,baja al azar
-646,2025-12-12,1,False,baja al azar
-647,2025-03-10,1,False,baja al azar
-648,2025-04-29,5,False,menciona anuncios
-649,2025-05-23,2,False,menciona anuncios
-650,2026-04-25,5,True,menciona anuncios
-651,2025-03-22,2,False,baja al azar
-652,2025-02-27,1,False,baja al azar
-653,2025-05-07,5,False,menciona anuncios
-654,2025-11-22,1,False,menciona anuncios
-655,2026-09-19,1,True,baja al azar
-656,2026-10-28,1,True,baja al azar
-657,2025-11-10,4,False,menciona anuncios
-658,2025-09-27,5,False,menciona anuncios
-659,2026-11-11,1,True,baja al azar
-660,2026-03-20,1,True,baja al azar
-661,2026-09-01,1,True,baja al azar
-662,2026-01-20,2,False,menciona anuncios
-663,2025-11-09,5,False,menciona anuncios
-664,2026-06-09,5,True,menciona anuncios
-665,2025-04-23,1,False,baja al azar
-666,2025-01-05,5,False,menciona anuncios
-667,2025-10-06,3,False,menciona anuncios
-668,2025-08-28,4,False,menciona anuncios
-669,2026-11-26,2,True,baja al azar
-670,2025-06-19,4,False,menciona anuncios
-671,2025-01-17,5,False,menciona anuncios
-672,2026-11-09,1,True,menciona anuncios
-673,2025-12-19,1,False,baja al azar
-674,2026-04-17,2,True,baja al azar
-675,2025-11-02,5,False,menciona anuncios
-676,2025-04-06,1,False,menciona anuncios
-677,2026-02-13,1,True,menciona anuncios
-678,2026-10-17,1,True,baja al azar
-679,2025-05-17,1,False,menciona anuncios
-680,2025-06-19,5,False,menciona anuncios
-681,2026-12-11,1,True,menciona anuncios
-682,2026-09-14,1,True,menciona anuncios
-683,2026-12-06,5,True,menciona anuncios
-684,2026-06-14,2,True,baja al azar
-685,2026-11-18,1,True,baja al azar
-686,2026-03-29,1,True,baja al azar
-687,2026-03-29,1,True,baja al azar
-688,2026-06-07,1,True,baja al azar
-689,2026-11-01,1,True,menciona anuncios
-690,2025-10-20,1,False,menciona anuncios
-691,2026-05-20,2,True,baja al azar
-692,2025-06-24,5,False,menciona anuncios
-693,2026-04-09,4,True,menciona anuncios
-694,2026-07-02,1,True,menciona anuncios
-695,2025-02-21,1,False,menciona anuncios
-696,2026-04-09,1,True,baja al azar
-697,2026-06-11,2,True,menciona anuncios
-698,2026-02-21,5,True,menciona anuncios
-699,2026-10-18,1,True,baja al azar
-700,2025-05-24,1,False,menciona anuncios
-701,2025-07-12,5,False,menciona anuncios
-702,2026-10-22,1,True,menciona anuncios
-703,2026-01-01,4,False,menciona anuncios
-704,2025-01-31,5,False,menciona anuncios
-705,2026-10-12,1,True,menciona anuncios
-706,2025-07-06,1,False,baja al azar
-707,2025-05-19,4,False,menciona anuncios
-708,2026-04-01,1,True,baja al azar
-709,2025-04-10,1,False,menciona anuncios
-710,2025-12-07,5,False,menciona anuncios
-711,2025-04-08,5,False,menciona anuncios
-712,2026-03-22,1,True,baja al azar
-713,2026-09-10,1,True,baja al azar
-714,2025-11-07,5,False,menciona anuncios
-715,2026-06-11,1,True,baja al azar
-716,2025-08-19,5,False,menciona anuncios
-717,2026-11-06,5,True,menciona anuncios
-718,2025-04-07,2,False,baja al azar
-719,2026-05-31,3,True,menciona anuncios
-720,2026-05-11,1,True,menciona anuncios
-721,2026-03-21,1,True,baja al azar
-722,2025-09-05,3,False,menciona anuncios
-723,2026-05-08,1,True,menciona anuncios
-724,2025-04-08,5,False,menciona anuncios
-725,2025-10-11,1,False,baja al azar
-726,2026-10-19,1,True,baja al azar
-727,2025-11-10,5,False,menciona anuncios
-728,2025-02-06,1,False,baja al azar
-729,2025-01-30,1,False,baja al azar
-730,2025-05-24,5,False,menciona anuncios
-731,2026-11-18,1,True,baja al azar
-732,2026-11-28,1,True,baja al azar
-733,2025-05-04,5,False,menciona anuncios
-734,2025-10-25,5,False,menciona anuncios
-735,2025-02-15,4,False,menciona anuncios
-736,2025-09-21,1,False,baja al azar
-737,2025-03-07,5,False,menciona anuncios
-738,2026-02-15,5,True,menciona anuncios
-739,2026-05-28,5,True,menciona anuncios
-740,2025-05-06,5,False,menciona anuncios
-741,2025-06-08,4,False,menciona anuncios
-742,2026-10-18,1,True,baja al azar
-743,2025-01-28,5,False,menciona anuncios
-744,2025-10-26,2,False,menciona anuncios
-745,2025-08-22,5,False,menciona anuncios
-746,2026-05-04,1,True,baja al azar
-747,2026-05-13,1,True,baja al azar
-748,2025-09-05,1,False,menciona anuncios
-749,2025-09-07,5,False,menciona anuncios
-750,2025-04-26,1,False,menciona anuncios
-751,2025-09-25,5,False,menciona anuncios
-752,2025-11-12,5,False,menciona anuncios
-753,2026-02-08,5,False,menciona anuncios
-754,2026-10-09,2,True,menciona anuncios
-755,2025-06-22,4,False,menciona anuncios
-756,2025-08-07,4,False,menciona anuncios
-757,2025-07-11,5,False,menciona anuncios
-758,2025-03-08,1,False,menciona anuncios
-759,2025-09-05,5,False,menciona anuncios
-760,2026-12-12,1,True,baja al azar
-761,2026-11-04,2,True,menciona anuncios
-762,2025-04-07,5,False,menciona anuncios
-763,2025-01-15,5,False,menciona anuncios
-764,2025-11-02,1,False,baja al azar
-765,2026-10-02,5,True,menciona anuncios
-766,2025-09-12,5,False,menciona anuncios
-767,2025-06-01,5,False,menciona anuncios
-768,2025-04-13,5,False,menciona anuncios
-769,2026-02-14,1,True,menciona anuncios
-770,2026-04-13,1,True,baja al azar
-771,2026-05-23,1,True,baja al azar
-772,2025-04-05,1,False,baja al azar
-773,2025-07-26,2,False,baja al azar
-774,2026-02-27,1,True,baja al azar
-775,2025-05-25,1,False,menciona anuncios
-776,2026-11-02,5,True,menciona anuncios
-777,2026-09-10,5,True,menciona anuncios
-778,2026-11-01,5,True,menciona anuncios
-779,2026-05-24,1,True,baja al azar
-780,2026-09-04,2,True,menciona anuncios
-781,2026-03-20,1,True,baja al azar
-782,2026-04-13,5,True,menciona anuncios
-783,2026-12-23,1,True,menciona anuncios
-784,2025-05-10,5,False,menciona anuncios
-785,2025-10-30,1,False,baja al azar
-786,2026-10-18,1,True,baja al azar
-787,2025-02-18,5,False,menciona anuncios
-788,2025-10-30,5,False,menciona anuncios
-789,2025-12-28,2,False,baja al azar
-790,2026-04-12,1,True,baja al azar
-791,2025-07-08,5,False,menciona anuncios
-792,2026-05-14,1,True,baja al azar
-793,2026-02-14,4,True,menciona anuncios
-794,2026-05-05,1,True,menciona anuncios
-795,2025-10-30,5,False,menciona anuncios
-796,2026-10-15,1,True,baja al azar
-797,2025-03-02,5,False,menciona anuncios
-798,2026-11-15,5,True,menciona anuncios
-799,2026-03-01,1,True,baja al azar
-800,2026-05-17,5,True,menciona anuncios
-801,2025-01-14,5,False,menciona anuncios
-802,2025-04-04,5,False,menciona anuncios
-803,2026-09-15,1,True,baja al azar
-804,2026-12-17,1,True,menciona anuncios
-805,2025-03-10,5,False,menciona anuncios
-806,2025-06-30,1,False,baja al azar
-807,2025-06-22,5,False,menciona anuncios
-808,2026-09-29,1,True,menciona anuncios
-809,2025-06-07,1,False,menciona anuncios
-810,2026-06-26,1,True,baja al azar
-811,2025-05-24,1,False,baja al azar
-812,2026-10-17,4,True,menciona anuncios
-813,2025-09-07,5,False,menciona anuncios
-814,2026-11-05,5,True,menciona anuncios
-815,2026-01-13,1,False,baja al azar
-816,2025-10-23,5,False,menciona anuncios
-817,2025-01-29,1,False,baja al azar
-818,2026-04-25,5,True,menciona anuncios
-819,2025-04-06,5,False,menciona anuncios
-820,2025-01-01,1,False,baja al azar
-821,2026-11-03,5,True,menciona anuncios
-822,2025-05-04,4,False,menciona anuncios
-823,2026-06-01,5,True,menciona anuncios
-824,2025-06-09,1,False,baja al azar
-825,2026-09-19,1,True,baja al azar
-826,2026-12-11,2,True,baja al azar
-827,2025-01-17,2,False,menciona anuncios
-828,2025-12-30,1,False,baja al azar
-829,2025-08-31,2,False,menciona anuncios
-830,2025-10-03,5,False,menciona anuncios
-831,2026-12-16,5,True,menciona anuncios
-832,2025-08-12,2,False,menciona anuncios
-833,2025-09-03,1,False,baja al azar
-834,2026-02-15,1,True,menciona anuncios
-835,2025-06-25,1,False,baja al azar
-836,2026-04-02,2,True,baja al azar
-837,2026-09-10,1,True,baja al azar
-838,2026-11-19,1,True,baja al azar
-839,2026-11-23,3,True,menciona anuncios
-840,2026-06-28,5,True,menciona anuncios
-841,2025-07-08,2,False,baja al azar
-842,2025-06-04,2,False,baja al azar
-843,2026-02-27,5,True,menciona anuncios
-844,2025-06-28,1,False,baja al azar
-845,2025-03-20,5,False,menciona anuncios
-846,2025-10-07,5,False,menciona anuncios
-847,2026-09-06,4,True,menciona anuncios
-848,2025-01-15,3,False,menciona anuncios
-849,2025-04-30,2,False,baja al azar
-850,2025-03-21,1,False,baja al azar
-851,2026-10-27,5,True,menciona anuncios
-852,2025-03-05,5,False,menciona anuncios
-853,2025-03-10,5,False,menciona anuncios
-854,2025-05-19,1,False,baja al azar
-855,2025-10-28,5,False,menciona anuncios
-856,2026-09-29,2,True,baja al azar
-857,2025-07-30,1,False,menciona anuncios
-858,2025-08-03,3,False,menciona anuncios
-859,2026-11-16,1,True,baja al azar
-860,2026-01-07,5,False,menciona anuncios
-861,2026-09-19,1,True,baja al azar
-862,2026-12-06,1,True,menciona anuncios
-863,2025-04-04,1,False,baja al azar
-864,2025-11-24,2,False,baja al azar
-865,2025-08-16,4,False,menciona anuncios
-866,2026-11-28,1,True,baja al azar
-867,2026-12-02,1,True,baja al azar
-868,2025-08-29,5,False,menciona anuncios
-869,2026-09-22,5,True,menciona anuncios
-870,2025-07-22,1,False,baja al azar
-871,2025-08-31,5,False,menciona anuncios
-872,2025-08-03,5,False,menciona anuncios
-873,2025-04-02,1,False,baja al azar
-874,2026-06-01,1,True,baja al azar
-875,2026-10-08,1,True,baja al azar
-876,2025-02-06,3,False,menciona anuncios
-877,2025-02-16,5,False,menciona anuncios
-878,2025-12-17,1,False,baja al azar
-879,2026-12-14,1,True,menciona anuncios
-880,2025-11-15,4,False,menciona anuncios
-881,2025-04-26,5,False,menciona anuncios
-882,2025-06-25,1,False,baja al azar
-883,2026-05-20,5,True,menciona anuncios
-884,2026-06-11,1,True,baja al azar
-885,2025-04-11,5,False,menciona anuncios
-886,2026-06-26,5,True,menciona anuncios
-887,2025-10-22,4,False,menciona anuncios
-888,2025-03-06,1,False,baja al azar
-889,2026-01-25,5,False,menciona anuncios
-890,2026-04-16,1,True,baja al azar
-891,2026-06-19,1,True,baja al azar
-892,2025-09-29,5,False,menciona anuncios
-893,2025-05-31,1,False,baja al azar
-894,2026-09-18,1,True,menciona anuncios
-895,2025-01-30,4,False,menciona anuncios
-896,2026-06-03,1,True,baja al azar
-897,2026-12-22,2,True,menciona anuncios
-898,2025-01-09,2,False,baja al azar
-899,2025-04-28,1,False,baja al azar
-900,2026-03-30,1,True,baja al azar
-901,2026-09-19,1,True,baja al azar
-902,2025-09-04,5,False,menciona anuncios
-903,2026-09-15,5,True,menciona anuncios
-904,2026-02-13,5,True,menciona anuncios
-905,2025-02-15,5,False,menciona anuncios
-906,2025-01-15,1,False,baja al azar
-907,2025-05-08,5,False,menciona anuncios
-908,2026-01-10,1,False,baja al azar
-909,2026-02-14,1,True,menciona anuncios
-910,2026-12-23,4,True,menciona anuncios
-911,2025-09-23,1,False,menciona anuncios
-912,2026-05-07,1,True,baja al azar
-913,2025-02-05,5,False,menciona anuncios
-914,2025-07-12,1,False,menciona anuncios
-915,2025-04-29,1,False,menciona anuncios
-916,2026-10-26,1,True,baja al azar
-917,2026-09-20,1,True,baja al azar
-918,2026-12-05,5,True,menciona anuncios
-919,2025-05-23,1,False,baja al azar
-920,2026-12-02,1,True,baja al azar
-921,2026-11-12,1,True,baja al azar
-922,2025-02-16,5,False,menciona anuncios
-923,2025-04-03,2,False,baja al azar
-924,2026-06-26,1,True,baja al azar
-925,2026-04-17,5,True,menciona anuncios
-926,2026-06-13,4,True,menciona anuncios
-927,2025-04-15,4,False,menciona anuncios
-928,2025-10-03,5,False,menciona anuncios
-929,2026-09-03,5,True,menciona anuncios
-930,2025-09-11,2,False,menciona anuncios
-931,2026-10-17,2,True,menciona anuncios
-932,2026-04-18,1,True,menciona anuncios
-933,2025-02-06,2,False,baja al azar
-934,2026-01-25,4,False,menciona anuncios
-935,2025-06-09,5,False,menciona anuncios
-936,2025-05-13,5,False,menciona anuncios
-937,2026-02-22,1,True,baja al azar
-938,2025-11-08,1,False,baja al azar
-939,2025-01-03,5,False,menciona anuncios
-940,2026-02-01,1,False,menciona anuncios
-941,2025-09-25,2,False,baja al azar
-942,2026-05-30,5,True,menciona anuncios
-943,2025-10-06,1,False,baja al azar
-944,2025-04-21,5,False,menciona anuncios
-945,2025-01-14,5,False,menciona anuncios
-946,2025-03-25,1,False,baja al azar
-947,2026-09-16,2,True,baja al azar
-948,2025-09-09,5,False,menciona anuncios
-949,2026-01-12,1,False,menciona anuncios
-950,2026-07-06,1,True,menciona anuncios
+7,2025-05-10,5,False,menciona anuncios
+8,2025-10-13,4,False,menciona anuncios
+9,2025-03-14,4,False,menciona anuncios
+10,2026-10-17,2,True,menciona anuncios
+11,2025-07-31,5,False,menciona anuncios
+12,2026-11-12,1,True,menciona anuncios
+13,2025-02-26,5,False,menciona anuncios
+14,2025-11-04,5,False,menciona anuncios
+15,2026-01-02,4,False,menciona anuncios
+16,2025-06-19,5,False,menciona anuncios
+17,2025-05-19,5,False,menciona anuncios
+18,2025-05-13,5,False,menciona anuncios
+19,2025-09-05,1,False,menciona anuncios
+20,2025-04-09,5,False,menciona anuncios
+21,2025-07-30,5,False,menciona anuncios
+22,2025-06-24,5,False,menciona anuncios
+23,2025-06-06,5,False,menciona anuncios
+24,2025-10-07,4,False,menciona anuncios
+25,2026-03-02,5,True,menciona anuncios
+26,2025-04-01,5,False,menciona anuncios
+27,2025-08-17,5,False,menciona anuncios
+28,2025-11-02,5,False,menciona anuncios
+29,2026-06-02,5,True,menciona anuncios
+30,2026-07-03,4,True,menciona anuncios
+31,2025-11-24,5,False,menciona anuncios
+32,2026-06-01,5,True,menciona anuncios
+33,2025-04-06,1,False,menciona anuncios
+34,2026-12-08,5,True,menciona anuncios
+35,2026-01-08,1,False,menciona anuncios
+36,2025-09-23,1,False,menciona anuncios
+37,2026-02-13,5,True,menciona anuncios
+38,2025-06-12,5,False,menciona anuncios
+39,2025-02-26,5,False,menciona anuncios
+40,2026-09-19,1,True,menciona anuncios
+41,2026-10-28,5,True,menciona anuncios
+42,2025-10-03,5,False,menciona anuncios
+43,2026-12-08,5,True,menciona anuncios
+44,2026-04-01,1,True,menciona anuncios
+45,2025-03-19,5,False,menciona anuncios
+46,2025-10-28,1,False,menciona anuncios
+47,2026-09-22,3,True,menciona anuncios
+48,2025-10-28,5,False,menciona anuncios
+49,2025-04-01,5,False,menciona anuncios
+50,2025-06-14,4,False,menciona anuncios
+51,2026-02-21,5,True,menciona anuncios
+52,2026-06-30,1,True,menciona anuncios
+53,2025-08-16,5,False,menciona anuncios
+54,2026-10-08,2,True,menciona anuncios
+55,2026-09-01,1,True,menciona anuncios
+56,2025-09-02,5,False,menciona anuncios
+57,2026-03-23,1,True,menciona anuncios
+58,2025-06-12,5,False,menciona anuncios
+59,2025-10-25,5,False,menciona anuncios
+60,2025-04-07,5,False,menciona anuncios
+61,2025-01-10,1,False,menciona anuncios
+62,2025-08-19,5,False,menciona anuncios
+63,2025-04-05,5,False,menciona anuncios
+64,2025-11-03,4,False,menciona anuncios
+65,2025-05-12,5,False,menciona anuncios
+66,2025-05-21,5,False,menciona anuncios
+67,2025-03-02,5,False,menciona anuncios
+68,2025-08-23,5,False,menciona anuncios
+69,2025-06-02,5,False,menciona anuncios
+70,2026-09-06,5,True,menciona anuncios
+71,2025-09-05,5,False,menciona anuncios
+72,2025-07-23,5,False,menciona anuncios
+73,2025-10-22,5,False,menciona anuncios
+74,2025-09-22,5,False,menciona anuncios
+75,2025-03-06,5,False,menciona anuncios
+76,2025-02-03,5,False,menciona anuncios
+77,2025-08-25,5,False,menciona anuncios
+78,2026-11-01,1,True,menciona anuncios
+79,2026-05-11,5,True,menciona anuncios
+80,2026-09-14,5,True,menciona anuncios
+81,2026-06-03,1,True,menciona anuncios
+82,2026-10-22,3,True,menciona anuncios
+83,2025-05-25,1,False,menciona anuncios
+84,2026-11-01,4,True,menciona anuncios
+85,2025-07-29,5,False,menciona anuncios
+86,2025-05-03,5,False,menciona anuncios
+87,2025-08-12,2,False,menciona anuncios
+88,2025-04-17,5,False,menciona anuncios
+89,2025-04-21,5,False,menciona anuncios
+90,2026-09-14,5,True,menciona anuncios
+91,2025-02-17,5,False,menciona anuncios
+92,2025-08-23,5,False,menciona anuncios
+93,2025-04-14,5,False,menciona anuncios
+94,2025-01-19,4,False,menciona anuncios
+95,2026-06-24,5,True,menciona anuncios
+96,2026-11-12,5,True,menciona anuncios
+97,2025-04-13,1,False,menciona anuncios
+98,2025-09-27,5,False,menciona anuncios
+99,2025-07-26,5,False,menciona anuncios
+100,2026-11-11,5,True,menciona anuncios
+101,2025-10-11,1,False,menciona anuncios
+102,2025-06-28,5,False,menciona anuncios
+103,2026-02-11,1,True,menciona anuncios
+104,2026-09-26,5,True,menciona anuncios
+105,2025-05-02,4,False,menciona anuncios
+106,2025-01-24,5,False,menciona anuncios
+107,2025-09-06,5,False,menciona anuncios
+108,2025-05-31,5,False,menciona anuncios
+109,2025-07-31,5,False,menciona anuncios
+110,2026-12-16,1,True,menciona anuncios
+111,2025-04-12,4,False,menciona anuncios
+112,2025-08-13,5,False,menciona anuncios
+113,2025-06-28,1,False,menciona anuncios
+114,2026-05-28,4,True,menciona anuncios
+115,2025-07-30,4,False,menciona anuncios
+116,2026-05-15,5,True,menciona anuncios
+117,2025-04-05,5,False,menciona anuncios
+118,2025-06-28,5,False,menciona anuncios
+119,2026-01-13,5,False,menciona anuncios
+120,2025-08-05,5,False,menciona anuncios
+121,2026-03-01,5,True,menciona anuncios
+122,2026-02-09,1,True,menciona anuncios
+123,2025-11-22,1,False,menciona anuncios
+124,2026-01-19,5,False,menciona anuncios
+125,2026-05-06,1,True,menciona anuncios
+126,2025-04-25,5,False,menciona anuncios
+127,2026-12-03,5,True,menciona anuncios
+128,2025-06-30,5,False,menciona anuncios
+129,2025-08-05,3,False,menciona anuncios
+130,2025-01-26,5,False,menciona anuncios
+131,2026-06-11,4,True,menciona anuncios
+132,2025-04-25,5,False,menciona anuncios
+133,2025-11-04,1,False,menciona anuncios
+134,2025-10-14,4,False,menciona anuncios
+135,2025-07-31,5,False,menciona anuncios
+136,2025-08-03,1,False,menciona anuncios
+137,2025-10-30,5,False,menciona anuncios
+138,2025-05-05,5,False,menciona anuncios
+139,2025-09-18,5,False,menciona anuncios
+140,2026-06-28,1,True,menciona anuncios
+141,2026-10-02,5,True,menciona anuncios
+142,2026-06-30,5,True,menciona anuncios
+143,2026-09-16,1,True,menciona anuncios
+144,2026-11-08,3,True,menciona anuncios
+145,2025-02-17,5,False,menciona anuncios
+146,2025-03-19,5,False,menciona anuncios
+147,2026-01-25,1,False,menciona anuncios
+148,2025-09-04,5,False,menciona anuncios
+149,2025-06-21,4,False,menciona anuncios
+150,2025-04-11,4,False,menciona anuncios
+151,2025-04-12,4,False,menciona anuncios
+152,2025-12-15,5,False,menciona anuncios
+153,2025-01-05,5,False,menciona anuncios
+154,2025-05-01,1,False,menciona anuncios
+155,2026-05-18,5,True,menciona anuncios
+156,2026-09-14,5,True,menciona anuncios
+157,2026-02-24,5,True,menciona anuncios
+158,2025-02-12,5,False,menciona anuncios
+159,2025-07-03,5,False,menciona anuncios
+160,2025-08-15,5,False,menciona anuncios
+161,2025-09-12,1,False,menciona anuncios
+162,2025-04-16,1,False,menciona anuncios
+163,2025-09-05,5,False,menciona anuncios
+164,2026-11-13,4,True,menciona anuncios
+165,2025-03-15,5,False,menciona anuncios
+166,2025-08-31,5,False,menciona anuncios
+167,2025-07-31,5,False,menciona anuncios
+168,2025-01-04,5,False,menciona anuncios
+169,2025-02-17,5,False,menciona anuncios
+170,2026-02-05,5,False,menciona anuncios
+171,2025-03-27,3,False,menciona anuncios
+172,2025-09-08,1,False,menciona anuncios
+173,2026-06-15,5,True,menciona anuncios
+174,2026-02-24,5,True,menciona anuncios
+175,2026-09-09,5,True,menciona anuncios
+176,2025-06-06,3,False,menciona anuncios
+177,2025-04-05,5,False,menciona anuncios
+178,2026-01-08,5,False,menciona anuncios
+179,2025-04-08,5,False,menciona anuncios
+180,2026-02-02,2,False,menciona anuncios
+181,2026-10-08,4,True,menciona anuncios
+182,2026-09-01,3,True,menciona anuncios
+183,2026-10-30,1,True,menciona anuncios
+184,2025-10-22,5,False,menciona anuncios
+185,2025-09-01,5,False,menciona anuncios
+186,2025-09-29,1,False,menciona anuncios
+187,2025-01-22,5,False,menciona anuncios
+188,2025-09-06,5,False,menciona anuncios
+189,2026-11-26,1,True,menciona anuncios
+190,2025-07-21,4,False,menciona anuncios
+191,2026-06-15,5,True,menciona anuncios
+192,2026-01-20,5,False,menciona anuncios
+193,2025-09-01,5,False,menciona anuncios
+194,2025-03-15,3,False,menciona anuncios
+195,2025-09-05,5,False,menciona anuncios
+196,2025-05-08,5,False,menciona anuncios
+197,2025-09-02,5,False,menciona anuncios
+198,2025-09-30,1,False,menciona anuncios
+199,2026-01-15,1,False,menciona anuncios
+200,2026-12-09,1,True,menciona anuncios
+201,2025-06-16,4,False,menciona anuncios
+202,2026-10-11,3,True,menciona anuncios
+203,2025-03-13,5,False,menciona anuncios
+204,2026-11-05,5,True,menciona anuncios
+205,2026-09-29,5,True,menciona anuncios
+206,2025-07-27,5,False,menciona anuncios
+207,2025-09-03,3,False,menciona anuncios
+208,2026-11-21,5,True,menciona anuncios
+209,2025-02-28,5,False,menciona anuncios
+210,2025-08-31,5,False,menciona anuncios
+211,2026-06-25,1,True,menciona anuncios
+212,2025-07-31,5,False,menciona anuncios
+213,2026-11-05,4,True,menciona anuncios
+214,2025-08-29,3,False,menciona anuncios
+215,2025-01-22,5,False,menciona anuncios
+216,2025-03-02,5,False,menciona anuncios
+217,2026-10-02,1,True,menciona anuncios
+218,2025-11-21,5,False,menciona anuncios
+219,2025-04-28,1,False,menciona anuncios
+220,2026-05-20,5,True,menciona anuncios
+221,2025-04-16,1,False,menciona anuncios
+222,2025-01-27,1,False,menciona anuncios
+223,2025-08-29,5,False,menciona anuncios
+224,2026-02-18,5,True,menciona anuncios
+225,2026-09-03,5,True,menciona anuncios
+226,2025-04-01,5,False,menciona anuncios
+227,2025-08-25,2,False,menciona anuncios
+228,2026-06-02,1,True,menciona anuncios
+229,2026-03-23,5,True,menciona anuncios
+230,2025-07-28,1,False,menciona anuncios
+231,2026-11-23,5,True,menciona anuncios
+232,2026-01-16,2,False,menciona anuncios
+233,2026-02-01,4,False,menciona anuncios
+234,2025-05-21,3,False,menciona anuncios
+235,2026-06-30,3,True,menciona anuncios
+236,2025-04-24,5,False,menciona anuncios
+237,2026-07-02,5,True,menciona anuncios
+238,2025-02-22,5,False,menciona anuncios
+239,2025-08-15,2,False,menciona anuncios
+240,2025-09-22,5,False,menciona anuncios
+241,2025-05-13,5,False,menciona anuncios
+242,2026-06-13,5,True,menciona anuncios
+243,2026-09-29,3,True,menciona anuncios
+244,2025-07-26,5,False,menciona anuncios
+245,2026-12-22,4,True,menciona anuncios
+246,2025-04-02,5,False,menciona anuncios
+247,2025-01-09,5,False,menciona anuncios
+248,2025-03-01,5,False,menciona anuncios
+249,2026-10-26,3,True,menciona anuncios
+250,2025-11-30,1,False,menciona anuncios
+251,2025-12-25,5,False,menciona anuncios
+252,2025-01-03,5,False,menciona anuncios
+253,2026-05-31,3,True,menciona anuncios
+254,2025-04-07,5,False,menciona anuncios
+255,2025-07-12,1,False,menciona anuncios
+256,2025-10-14,4,False,menciona anuncios
+257,2025-05-21,1,False,menciona anuncios
+258,2025-02-14,5,False,menciona anuncios
+259,2026-01-10,5,False,menciona anuncios
+260,2025-01-27,5,False,menciona anuncios
+261,2026-02-03,1,False,menciona anuncios
+262,2025-08-25,1,False,menciona anuncios
+263,2025-02-22,5,False,menciona anuncios
+264,2025-11-13,5,False,menciona anuncios
+265,2026-10-28,5,True,menciona anuncios
+266,2026-10-28,1,True,menciona anuncios
+267,2026-09-09,5,True,menciona anuncios
+268,2026-04-01,1,True,menciona anuncios
+269,2025-01-25,5,False,menciona anuncios
+270,2025-08-22,1,False,menciona anuncios
+271,2025-05-15,5,False,menciona anuncios
+272,2026-12-12,1,True,menciona anuncios
+273,2026-05-24,3,True,menciona anuncios
+274,2025-07-24,5,False,menciona anuncios
+275,2025-11-22,5,False,menciona anuncios
+276,2025-06-09,5,False,menciona anuncios
+277,2026-02-14,2,True,menciona anuncios
+278,2026-06-01,5,True,menciona anuncios
+279,2025-10-14,5,False,menciona anuncios
+280,2025-08-03,5,False,menciona anuncios
+281,2026-09-16,5,True,menciona anuncios
+282,2026-09-22,4,True,menciona anuncios
+283,2025-02-10,5,False,menciona anuncios
+284,2025-09-09,5,False,menciona anuncios
+285,2025-04-28,5,False,menciona anuncios
+286,2026-06-30,5,True,menciona anuncios
+287,2025-12-28,5,False,menciona anuncios
+288,2025-08-12,5,False,menciona anuncios
+289,2026-01-13,5,False,menciona anuncios
+290,2026-01-30,5,False,menciona anuncios
+291,2026-02-13,5,True,menciona anuncios
+292,2026-05-06,1,True,menciona anuncios
+293,2025-05-21,5,False,menciona anuncios
+294,2025-06-25,5,False,menciona anuncios
+295,2025-04-18,5,False,menciona anuncios
+296,2026-02-21,5,True,menciona anuncios
+297,2026-05-14,4,True,menciona anuncios
+298,2025-12-03,1,False,menciona anuncios
+299,2025-05-23,5,False,menciona anuncios
+300,2026-02-15,4,True,menciona anuncios
+301,2026-04-03,5,True,menciona anuncios
+302,2026-11-30,1,True,menciona anuncios
+303,2025-06-06,5,False,menciona anuncios
+304,2026-11-23,5,True,menciona anuncios
+305,2025-11-26,1,False,menciona anuncios
+306,2026-01-25,1,False,menciona anuncios
+307,2025-04-11,5,False,menciona anuncios
+308,2025-08-16,5,False,menciona anuncios
+309,2025-10-04,1,False,menciona anuncios
+310,2025-09-15,5,False,menciona anuncios
+311,2025-02-18,5,False,menciona anuncios
+312,2025-02-12,5,False,menciona anuncios
+313,2025-02-16,1,False,menciona anuncios
+314,2025-09-05,5,False,menciona anuncios
+315,2026-02-13,1,True,menciona anuncios
+316,2025-09-13,5,False,menciona anuncios
+317,2025-02-17,5,False,menciona anuncios
+318,2025-03-20,5,False,menciona anuncios
+319,2025-05-14,5,False,menciona anuncios
+320,2026-01-20,5,False,menciona anuncios
+321,2025-05-15,5,False,menciona anuncios
+322,2026-12-13,1,True,menciona anuncios
+323,2025-03-13,1,False,menciona anuncios
+324,2025-02-06,4,False,menciona anuncios
+325,2025-12-07,5,False,menciona anuncios
+326,2025-09-08,5,False,menciona anuncios
+327,2025-08-16,1,False,menciona anuncios
+328,2026-02-13,4,True,menciona anuncios
+329,2025-11-20,3,False,menciona anuncios
+330,2025-07-07,5,False,menciona anuncios
+331,2025-10-07,3,False,menciona anuncios
+332,2025-12-07,1,False,menciona anuncios
+333,2025-03-08,4,False,menciona anuncios
+334,2025-10-30,5,False,menciona anuncios
+335,2025-05-22,5,False,menciona anuncios
+336,2025-08-16,5,False,menciona anuncios
+337,2025-02-28,5,False,menciona anuncios
+338,2025-08-15,5,False,menciona anuncios
+339,2026-10-27,1,True,menciona anuncios
+340,2025-04-06,5,False,menciona anuncios
+341,2025-05-14,5,False,menciona anuncios
+342,2026-01-20,3,False,menciona anuncios
+343,2026-06-30,1,True,menciona anuncios
+344,2026-11-04,5,True,menciona anuncios
+345,2025-06-25,5,False,menciona anuncios
+346,2025-03-01,5,False,menciona anuncios
+347,2026-06-11,3,True,menciona anuncios
+348,2026-09-04,3,True,menciona anuncios
+349,2025-03-06,5,False,menciona anuncios
+350,2025-09-24,5,False,menciona anuncios
+351,2025-08-27,5,False,menciona anuncios
+352,2025-03-16,1,False,menciona anuncios
+353,2025-05-12,1,False,menciona anuncios
+354,2025-08-19,5,False,menciona anuncios
+355,2025-04-13,5,False,menciona anuncios
+356,2026-02-18,5,True,menciona anuncios
+357,2025-04-26,5,False,menciona anuncios
+358,2025-05-22,5,False,menciona anuncios
+359,2025-03-02,5,False,menciona anuncios
+360,2026-12-21,1,True,menciona anuncios
+361,2026-05-07,4,True,menciona anuncios
+362,2025-05-17,5,False,menciona anuncios
+363,2025-10-03,5,False,menciona anuncios
+364,2025-04-29,5,False,menciona anuncios
+365,2025-05-23,2,False,menciona anuncios
+366,2026-04-25,5,True,menciona anuncios
+367,2025-05-07,5,False,menciona anuncios
+368,2025-11-22,1,False,menciona anuncios
+369,2025-11-10,4,False,menciona anuncios
+370,2025-09-27,5,False,menciona anuncios
+371,2026-01-20,2,False,menciona anuncios
+372,2025-11-09,5,False,menciona anuncios
+373,2026-06-09,5,True,menciona anuncios
+374,2025-01-05,5,False,menciona anuncios
+375,2025-10-06,3,False,menciona anuncios
+376,2025-08-28,4,False,menciona anuncios
+377,2025-06-19,4,False,menciona anuncios
+378,2025-01-17,5,False,menciona anuncios
+379,2026-11-09,1,True,menciona anuncios
+380,2025-11-02,5,False,menciona anuncios
+381,2025-04-06,1,False,menciona anuncios
+382,2026-02-13,1,True,menciona anuncios
+383,2025-05-17,1,False,menciona anuncios
+384,2025-06-19,5,False,menciona anuncios
+385,2026-12-11,1,True,menciona anuncios
+386,2026-09-14,1,True,menciona anuncios
+387,2026-12-06,5,True,menciona anuncios
+388,2026-11-01,1,True,menciona anuncios
+389,2025-10-20,1,False,menciona anuncios
+390,2025-06-24,5,False,menciona anuncios
+391,2026-04-09,4,True,menciona anuncios
+392,2026-07-02,1,True,menciona anuncios
+393,2025-02-21,1,False,menciona anuncios
+394,2026-06-11,2,True,menciona anuncios
+395,2026-02-21,5,True,menciona anuncios
+396,2025-05-24,1,False,menciona anuncios
+397,2025-07-12,5,False,menciona anuncios
+398,2026-10-22,1,True,menciona anuncios
+399,2026-01-01,4,False,menciona anuncios
+400,2025-01-31,5,False,menciona anuncios
+401,2026-10-12,1,True,menciona anuncios
+402,2025-05-19,4,False,menciona anuncios
+403,2025-04-10,1,False,menciona anuncios
+404,2025-12-07,5,False,menciona anuncios
+405,2025-04-08,5,False,menciona anuncios
+406,2025-11-07,5,False,menciona anuncios
+407,2025-08-19,5,False,menciona anuncios
+408,2026-11-06,5,True,menciona anuncios
+409,2026-05-31,3,True,menciona anuncios
+410,2026-05-11,1,True,menciona anuncios
+411,2025-09-05,3,False,menciona anuncios
+412,2026-05-08,1,True,menciona anuncios
+413,2025-04-08,5,False,menciona anuncios
+414,2025-11-10,5,False,menciona anuncios
+415,2025-05-24,5,False,menciona anuncios
+416,2025-05-04,5,False,menciona anuncios
+417,2025-10-25,5,False,menciona anuncios
+418,2025-02-15,4,False,menciona anuncios
+419,2025-03-07,5,False,menciona anuncios
+420,2026-02-15,5,True,menciona anuncios
+421,2026-05-28,5,True,menciona anuncios
+422,2025-05-06,5,False,menciona anuncios
+423,2025-06-08,4,False,menciona anuncios
+424,2025-01-28,5,False,menciona anuncios
+425,2025-10-26,2,False,menciona anuncios
+426,2025-08-22,5,False,menciona anuncios
+427,2025-09-05,1,False,menciona anuncios
+428,2025-09-07,5,False,menciona anuncios
+429,2025-04-26,1,False,menciona anuncios
+430,2025-09-25,5,False,menciona anuncios
+431,2025-11-12,5,False,menciona anuncios
+432,2026-02-08,5,False,menciona anuncios
+433,2026-10-09,2,True,menciona anuncios
+434,2025-06-22,4,False,menciona anuncios
+435,2025-08-07,4,False,menciona anuncios
+436,2025-07-11,5,False,menciona anuncios
+437,2025-03-08,1,False,menciona anuncios
+438,2025-09-05,5,False,menciona anuncios
+439,2026-11-04,2,True,menciona anuncios
+440,2025-04-07,5,False,menciona anuncios
+441,2025-01-15,5,False,menciona anuncios
+442,2026-10-02,5,True,menciona anuncios
+443,2025-09-12,5,False,menciona anuncios
+444,2025-06-01,5,False,menciona anuncios
+445,2025-04-13,5,False,menciona anuncios
+446,2026-02-14,1,True,menciona anuncios
+447,2025-05-25,1,False,menciona anuncios
+448,2026-11-02,5,True,menciona anuncios
+449,2026-09-10,5,True,menciona anuncios
+450,2026-11-01,5,True,menciona anuncios
+451,2026-09-04,2,True,menciona anuncios
+452,2026-04-13,5,True,menciona anuncios
+453,2026-12-23,1,True,menciona anuncios
+454,2025-05-10,5,False,menciona anuncios
+455,2025-02-18,5,False,menciona anuncios
+456,2025-10-30,5,False,menciona anuncios
+457,2025-07-08,5,False,menciona anuncios
+458,2026-02-14,4,True,menciona anuncios
+459,2026-05-05,1,True,menciona anuncios
+460,2025-10-30,5,False,menciona anuncios
+461,2025-03-02,5,False,menciona anuncios
+462,2026-11-15,5,True,menciona anuncios
+463,2026-05-17,5,True,menciona anuncios
+464,2025-01-14,5,False,menciona anuncios
+465,2025-04-04,5,False,menciona anuncios
+466,2026-12-17,1,True,menciona anuncios
+467,2025-03-10,5,False,menciona anuncios
+468,2025-06-22,5,False,menciona anuncios
+469,2026-09-29,1,True,menciona anuncios
+470,2025-06-07,1,False,menciona anuncios
+471,2026-10-17,4,True,menciona anuncios
+472,2025-09-07,5,False,menciona anuncios
+473,2026-11-05,5,True,menciona anuncios
+474,2025-10-23,5,False,menciona anuncios
+475,2026-04-25,5,True,menciona anuncios
+476,2025-04-06,5,False,menciona anuncios
+477,2026-11-03,5,True,menciona anuncios
+478,2025-05-04,4,False,menciona anuncios
+479,2026-06-01,5,True,menciona anuncios
+480,2025-01-17,2,False,menciona anuncios
+481,2025-08-31,2,False,menciona anuncios
+482,2025-10-03,5,False,menciona anuncios
+483,2026-12-16,5,True,menciona anuncios
+484,2025-08-12,2,False,menciona anuncios
+485,2026-02-15,1,True,menciona anuncios
+486,2026-11-23,3,True,menciona anuncios
+487,2026-06-28,5,True,menciona anuncios
+488,2026-02-27,5,True,menciona anuncios
+489,2025-03-20,5,False,menciona anuncios
+490,2025-10-07,5,False,menciona anuncios
+491,2026-09-06,4,True,menciona anuncios
+492,2025-01-15,3,False,menciona anuncios
+493,2026-10-27,5,True,menciona anuncios
+494,2025-03-05,5,False,menciona anuncios
+495,2025-03-10,5,False,menciona anuncios
+496,2025-10-28,5,False,menciona anuncios
+497,2025-07-30,1,False,menciona anuncios
+498,2025-08-03,3,False,menciona anuncios
+499,2026-01-07,5,False,menciona anuncios
+500,2026-12-06,1,True,menciona anuncios
+501,2025-08-16,4,False,menciona anuncios
+502,2025-08-29,5,False,menciona anuncios
+503,2026-09-22,5,True,menciona anuncios
+504,2025-08-31,5,False,menciona anuncios
+505,2025-08-03,5,False,menciona anuncios
+506,2025-02-06,3,False,menciona anuncios
+507,2025-02-16,5,False,menciona anuncios
+508,2026-12-14,1,True,menciona anuncios
+509,2025-11-15,4,False,menciona anuncios
+510,2025-04-26,5,False,menciona anuncios
+511,2026-05-20,5,True,menciona anuncios
+512,2025-04-11,5,False,menciona anuncios
+513,2026-06-26,5,True,menciona anuncios
+514,2025-10-22,4,False,menciona anuncios
+515,2026-01-25,5,False,menciona anuncios
+516,2025-09-29,5,False,menciona anuncios
+517,2026-09-18,1,True,menciona anuncios
+518,2025-01-30,4,False,menciona anuncios
+519,2026-12-22,2,True,menciona anuncios
+520,2025-09-04,5,False,menciona anuncios
+521,2026-09-15,5,True,menciona anuncios
+522,2026-02-13,5,True,menciona anuncios
+523,2025-02-15,5,False,menciona anuncios
+524,2025-05-08,5,False,menciona anuncios
+525,2026-02-14,1,True,menciona anuncios
+526,2026-12-23,4,True,menciona anuncios
+527,2025-09-23,1,False,menciona anuncios
+528,2025-02-05,5,False,menciona anuncios
+529,2025-07-12,1,False,menciona anuncios
+530,2025-04-29,1,False,menciona anuncios
+531,2026-12-05,5,True,menciona anuncios
+532,2025-02-16,5,False,menciona anuncios
+533,2026-04-17,5,True,menciona anuncios
+534,2026-06-13,4,True,menciona anuncios
+535,2025-04-15,4,False,menciona anuncios
+536,2025-10-03,5,False,menciona anuncios
+537,2026-09-03,5,True,menciona anuncios
+538,2025-09-11,2,False,menciona anuncios
+539,2026-10-17,2,True,menciona anuncios
+540,2026-04-18,1,True,menciona anuncios
+541,2026-01-25,4,False,menciona anuncios
+542,2025-06-09,5,False,menciona anuncios
+543,2025-05-13,5,False,menciona anuncios
+544,2025-01-03,5,False,menciona anuncios
+545,2026-02-01,1,False,menciona anuncios
+546,2026-05-30,5,True,menciona anuncios
+547,2025-04-21,5,False,menciona anuncios
+548,2025-01-14,5,False,menciona anuncios
+549,2025-09-09,5,False,menciona anuncios
+550,2026-01-12,1,False,menciona anuncios
+551,2026-07-06,1,True,menciona anuncios
+552,2025-04-30,1,False,baja al azar
+553,2025-05-15,1,False,baja al azar
+554,2025-04-24,1,False,baja al azar
+555,2025-03-18,1,False,baja al azar
+556,2025-04-01,1,False,baja al azar
+557,2025-01-12,1,False,baja al azar
+558,2026-11-17,1,True,baja al azar
+559,2025-12-03,1,False,baja al azar
+560,2026-09-13,1,True,baja al azar
+561,2025-01-11,1,False,baja al azar
+562,2026-12-23,1,True,baja al azar
+563,2026-02-14,2,True,baja al azar
+564,2026-09-22,1,True,baja al azar
+565,2026-04-11,1,True,baja al azar
+566,2025-09-08,2,False,baja al azar
+567,2026-12-23,1,True,baja al azar
+568,2026-03-02,1,True,baja al azar
+569,2025-01-29,1,False,baja al azar
+570,2025-06-07,1,False,baja al azar
+571,2026-06-22,1,True,baja al azar
+572,2026-12-03,1,True,baja al azar
+573,2026-06-02,1,True,baja al azar
+574,2025-04-02,1,False,baja al azar
+575,2026-09-06,1,True,baja al azar
+576,2026-10-26,1,True,baja al azar
+577,2026-09-18,1,True,baja al azar
+578,2026-08-06,1,True,baja al azar
+579,2025-08-27,1,False,baja al azar
+580,2025-08-22,1,False,baja al azar
+581,2025-12-28,1,False,baja al azar
+582,2026-11-15,1,True,baja al azar
+583,2025-05-08,2,False,baja al azar
+584,2025-04-03,1,False,baja al azar
+585,2025-08-18,2,False,baja al azar
+586,2025-09-22,1,False,baja al azar
+587,2026-09-30,1,True,baja al azar
+588,2025-06-19,1,False,baja al azar
+589,2025-04-18,1,False,baja al azar
+590,2026-04-05,1,True,baja al azar
+591,2026-11-18,1,True,baja al azar
+592,2026-09-14,1,True,baja al azar
+593,2026-03-21,1,True,baja al azar
+594,2025-05-10,2,False,baja al azar
+595,2025-08-28,1,False,baja al azar
+596,2026-05-08,1,True,baja al azar
+597,2026-10-30,1,True,baja al azar
+598,2025-12-03,2,False,baja al azar
+599,2025-04-13,1,False,baja al azar
+600,2026-11-12,2,True,baja al azar
+601,2025-06-15,1,False,baja al azar
+602,2026-12-15,1,True,baja al azar
+603,2025-04-09,2,False,baja al azar
+604,2026-06-08,1,True,baja al azar
+605,2026-10-29,1,True,baja al azar
+606,2026-02-20,1,True,baja al azar
+607,2026-02-14,1,True,baja al azar
+608,2026-04-17,1,True,baja al azar
+609,2026-05-13,1,True,baja al azar
+610,2025-09-09,1,False,baja al azar
+611,2026-11-23,2,True,baja al azar
+612,2025-04-07,1,False,baja al azar
+613,2025-11-01,1,False,baja al azar
+614,2026-11-23,1,True,baja al azar
+615,2026-05-12,1,True,baja al azar
+616,2025-04-02,1,False,baja al azar
+617,2025-05-23,1,False,baja al azar
+618,2026-06-07,1,True,baja al azar
+619,2025-09-22,1,False,baja al azar
+620,2025-07-06,1,False,baja al azar
+621,2026-05-29,1,True,baja al azar
+622,2026-09-15,2,True,baja al azar
+623,2026-05-23,1,True,baja al azar
+624,2025-04-08,1,False,baja al azar
+625,2026-06-08,1,True,baja al azar
+626,2026-02-20,2,True,baja al azar
+627,2025-04-21,2,False,baja al azar
+628,2025-04-22,2,False,baja al azar
+629,2026-04-03,1,True,baja al azar
+630,2025-01-27,1,False,baja al azar
+631,2025-11-13,1,False,baja al azar
+632,2025-11-11,1,False,baja al azar
+633,2026-06-26,1,True,baja al azar
+634,2025-04-08,2,False,baja al azar
+635,2025-02-25,1,False,baja al azar
+636,2025-07-05,2,False,baja al azar
+637,2026-03-26,1,True,baja al azar
+638,2026-09-09,1,True,baja al azar
+639,2026-05-29,1,True,baja al azar
+640,2026-04-16,1,True,baja al azar
+641,2025-09-16,1,False,baja al azar
+642,2026-09-09,1,True,baja al azar
+643,2026-11-19,1,True,baja al azar
+644,2025-09-07,1,False,baja al azar
+645,2026-06-09,1,True,baja al azar
+646,2025-02-16,1,False,baja al azar
+647,2026-11-07,1,True,baja al azar
+648,2026-11-02,1,True,baja al azar
+649,2026-12-13,2,True,baja al azar
+650,2026-12-06,2,True,baja al azar
+651,2026-09-06,2,True,baja al azar
+652,2025-04-14,1,False,baja al azar
+653,2025-08-05,1,False,baja al azar
+654,2025-03-13,1,False,baja al azar
+655,2025-07-05,2,False,baja al azar
+656,2026-03-29,1,True,baja al azar
+657,2025-03-08,1,False,baja al azar
+658,2026-05-07,1,True,baja al azar
+659,2026-09-06,1,True,baja al azar
+660,2025-08-07,1,False,baja al azar
+661,2026-10-09,1,True,baja al azar
+662,2025-08-13,2,False,baja al azar
+663,2026-11-01,1,True,baja al azar
+664,2026-06-03,1,True,baja al azar
+665,2026-03-29,1,True,baja al azar
+666,2025-05-17,1,False,baja al azar
+667,2025-02-20,1,False,baja al azar
+668,2026-06-30,1,True,baja al azar
+669,2025-02-26,2,False,baja al azar
+670,2026-06-11,1,True,baja al azar
+671,2025-01-22,1,False,baja al azar
+672,2025-01-16,1,False,baja al azar
+673,2026-04-14,2,True,baja al azar
+674,2026-05-25,1,True,baja al azar
+675,2025-07-09,1,False,baja al azar
+676,2026-10-20,1,True,baja al azar
+677,2025-07-25,1,False,baja al azar
+678,2025-07-08,1,False,baja al azar
+679,2026-11-23,1,True,baja al azar
+680,2025-12-14,1,False,baja al azar
+681,2025-09-22,2,False,baja al azar
+682,2025-11-04,1,False,baja al azar
+683,2026-10-15,1,True,baja al azar
+684,2026-06-27,1,True,baja al azar
+685,2025-05-14,1,False,baja al azar
+686,2025-05-02,1,False,baja al azar
+687,2025-04-10,1,False,baja al azar
+688,2026-09-23,1,True,baja al azar
+689,2026-03-25,1,True,baja al azar
+690,2025-05-31,1,False,baja al azar
+691,2025-10-27,1,False,baja al azar
+692,2025-04-05,1,False,baja al azar
+693,2025-10-14,2,False,baja al azar
+694,2025-06-21,1,False,baja al azar
+695,2026-10-19,1,True,baja al azar
+696,2025-10-06,1,False,baja al azar
+697,2025-03-04,2,False,baja al azar
+698,2025-04-17,1,False,baja al azar
+699,2025-10-26,2,False,baja al azar
+700,2026-05-12,1,True,baja al azar
+701,2025-05-26,1,False,baja al azar
+702,2026-11-30,1,True,baja al azar
+703,2025-05-11,1,False,baja al azar
+704,2025-04-02,1,False,baja al azar
+705,2025-06-24,1,False,baja al azar
+706,2025-07-23,1,False,baja al azar
+707,2026-11-01,1,True,baja al azar
+708,2026-05-06,1,True,baja al azar
+709,2026-12-10,1,True,baja al azar
+710,2026-10-02,1,True,baja al azar
+711,2026-02-21,1,True,baja al azar
+712,2025-07-04,1,False,baja al azar
+713,2025-06-29,1,False,baja al azar
+714,2025-07-31,1,False,baja al azar
+715,2025-02-27,1,False,baja al azar
+716,2025-09-29,2,False,baja al azar
+717,2026-05-29,1,True,baja al azar
+718,2026-09-19,1,True,baja al azar
+719,2026-11-22,2,True,baja al azar
+720,2026-11-11,1,True,baja al azar
+721,2025-03-19,2,False,baja al azar
+722,2025-07-22,1,False,baja al azar
+723,2025-06-30,1,False,baja al azar
+724,2025-07-18,1,False,baja al azar
+725,2026-02-18,1,True,baja al azar
+726,2025-09-20,1,False,baja al azar
+727,2026-05-31,1,True,baja al azar
+728,2026-12-23,1,True,baja al azar
+729,2026-10-26,2,True,baja al azar
+730,2025-07-06,1,False,baja al azar
+731,2026-06-27,1,True,baja al azar
+732,2025-04-02,2,False,baja al azar
+733,2025-12-15,2,False,baja al azar
+734,2026-06-09,1,True,baja al azar
+735,2025-02-19,1,False,baja al azar
+736,2026-05-01,2,True,baja al azar
+737,2025-07-31,1,False,baja al azar
+738,2025-02-06,1,False,baja al azar
+739,2025-10-23,1,False,baja al azar
+740,2026-12-16,2,True,baja al azar
+741,2025-04-03,1,False,baja al azar
+742,2025-09-12,1,False,baja al azar
+743,2026-05-07,1,True,baja al azar
+744,2026-06-03,1,True,baja al azar
+745,2026-11-15,1,True,baja al azar
+746,2026-02-15,1,True,baja al azar
+747,2025-07-23,1,False,baja al azar
+748,2026-06-25,1,True,baja al azar
+749,2025-09-13,1,False,baja al azar
+750,2026-11-18,1,True,baja al azar
+751,2025-02-16,1,False,baja al azar
+752,2025-07-30,1,False,baja al azar
+753,2025-12-08,1,False,baja al azar
+754,2026-12-03,1,True,baja al azar
+755,2026-06-07,1,True,baja al azar
+756,2025-04-22,1,False,baja al azar
+757,2026-11-13,1,True,baja al azar
+758,2025-05-05,1,False,baja al azar
+759,2025-08-15,1,False,baja al azar
+760,2026-05-31,1,True,baja al azar
+761,2025-06-09,1,False,baja al azar
+762,2026-09-06,1,True,baja al azar
+763,2026-06-19,1,True,baja al azar
+764,2025-06-30,1,False,baja al azar
+765,2025-06-29,1,False,baja al azar
+766,2025-09-21,2,False,baja al azar
+767,2025-05-01,1,False,baja al azar
+768,2025-11-16,1,False,baja al azar
+769,2025-04-07,2,False,baja al azar
+770,2025-09-16,1,False,baja al azar
+771,2026-11-24,1,True,baja al azar
+772,2025-04-03,1,False,baja al azar
+773,2026-06-03,1,True,baja al azar
+774,2026-06-26,2,True,baja al azar
+775,2025-07-23,1,False,baja al azar
+776,2026-02-09,2,True,baja al azar
+777,2025-07-30,1,False,baja al azar
+778,2026-11-08,1,True,baja al azar
+779,2026-10-22,1,True,baja al azar
+780,2026-05-24,1,True,baja al azar
+781,2026-09-23,2,True,baja al azar
+782,2026-05-17,1,True,baja al azar
+783,2026-12-17,1,True,baja al azar
+784,2025-08-02,2,False,baja al azar
+785,2026-06-30,2,True,baja al azar
+786,2025-10-22,1,False,baja al azar
+787,2026-06-14,2,True,baja al azar
+788,2025-05-31,1,False,baja al azar
+789,2025-02-06,1,False,baja al azar
+790,2025-01-10,1,False,baja al azar
+791,2026-09-19,1,True,baja al azar
+792,2026-03-25,1,True,baja al azar
+793,2026-03-02,1,True,baja al azar
+794,2026-05-06,1,True,baja al azar
+795,2026-05-28,1,True,baja al azar
+796,2025-09-11,1,False,baja al azar
+797,2025-03-04,1,False,baja al azar
+798,2025-02-12,1,False,baja al azar
+799,2025-04-16,1,False,baja al azar
+800,2025-08-05,2,False,baja al azar
+801,2025-08-23,2,False,baja al azar
+802,2025-08-29,1,False,baja al azar
+803,2025-04-03,2,False,baja al azar
+804,2025-02-10,1,False,baja al azar
+805,2026-05-14,1,True,baja al azar
+806,2025-01-12,1,False,baja al azar
+807,2026-01-08,2,False,baja al azar
+808,2025-03-11,1,False,baja al azar
+809,2025-04-04,1,False,baja al azar
+810,2025-04-22,2,False,baja al azar
+811,2025-10-23,2,False,baja al azar
+812,2025-07-08,1,False,baja al azar
+813,2025-07-28,1,False,baja al azar
+814,2025-09-12,1,False,baja al azar
+815,2025-04-10,1,False,baja al azar
+816,2026-02-20,1,True,baja al azar
+817,2025-11-16,1,False,baja al azar
+818,2026-11-18,1,True,baja al azar
+819,2026-06-01,1,True,baja al azar
+820,2026-05-12,1,True,baja al azar
+821,2026-06-02,1,True,baja al azar
+822,2026-02-04,2,False,baja al azar
+823,2026-10-29,1,True,baja al azar
+824,2025-04-11,1,False,baja al azar
+825,2025-05-06,2,False,baja al azar
+826,2026-06-22,1,True,baja al azar
+827,2026-09-23,1,True,baja al azar
+828,2026-09-01,1,True,baja al azar
+829,2026-11-24,1,True,baja al azar
+830,2026-09-10,1,True,baja al azar
+831,2025-01-04,2,False,baja al azar
+832,2026-03-23,1,True,baja al azar
+833,2025-04-22,1,False,baja al azar
+834,2025-12-12,1,False,baja al azar
+835,2025-03-10,1,False,baja al azar
+836,2025-03-22,2,False,baja al azar
+837,2025-02-27,1,False,baja al azar
+838,2026-09-19,1,True,baja al azar
+839,2026-10-28,1,True,baja al azar
+840,2026-11-11,1,True,baja al azar
+841,2026-03-20,1,True,baja al azar
+842,2026-09-01,1,True,baja al azar
+843,2025-04-23,1,False,baja al azar
+844,2026-11-26,2,True,baja al azar
+845,2025-12-19,1,False,baja al azar
+846,2026-04-17,2,True,baja al azar
+847,2026-10-17,1,True,baja al azar
+848,2026-06-14,2,True,baja al azar
+849,2026-11-18,1,True,baja al azar
+850,2026-03-29,1,True,baja al azar
+851,2026-03-29,1,True,baja al azar
+852,2026-06-07,1,True,baja al azar
+853,2026-05-20,2,True,baja al azar
+854,2026-04-09,1,True,baja al azar
+855,2026-10-18,1,True,baja al azar
+856,2025-07-06,1,False,baja al azar
+857,2026-04-01,1,True,baja al azar
+858,2026-03-22,1,True,baja al azar
+859,2026-09-10,1,True,baja al azar
+860,2026-06-11,1,True,baja al azar
+861,2025-04-07,2,False,baja al azar
+862,2026-03-21,1,True,baja al azar
+863,2025-10-11,1,False,baja al azar
+864,2026-10-19,1,True,baja al azar
+865,2025-02-06,1,False,baja al azar
+866,2025-01-30,1,False,baja al azar
+867,2026-11-18,1,True,baja al azar
+868,2026-11-28,1,True,baja al azar
+869,2025-09-21,1,False,baja al azar
+870,2026-10-18,1,True,baja al azar
+871,2026-05-04,1,True,baja al azar
+872,2026-05-13,1,True,baja al azar
+873,2026-12-12,1,True,baja al azar
+874,2025-11-02,1,False,baja al azar
+875,2026-04-13,1,True,baja al azar
+876,2026-05-23,1,True,baja al azar
+877,2025-04-05,1,False,baja al azar
+878,2025-07-26,2,False,baja al azar
+879,2026-02-27,1,True,baja al azar
+880,2026-05-24,1,True,baja al azar
+881,2026-03-20,1,True,baja al azar
+882,2025-10-30,1,False,baja al azar
+883,2026-10-18,1,True,baja al azar
+884,2025-12-28,2,False,baja al azar
+885,2026-04-12,1,True,baja al azar
+886,2026-05-14,1,True,baja al azar
+887,2026-10-15,1,True,baja al azar
+888,2026-03-01,1,True,baja al azar
+889,2026-09-15,1,True,baja al azar
+890,2025-06-30,1,False,baja al azar
+891,2026-06-26,1,True,baja al azar
+892,2025-05-24,1,False,baja al azar
+893,2026-01-13,1,False,baja al azar
+894,2025-01-29,1,False,baja al azar
+895,2025-01-01,1,False,baja al azar
+896,2025-06-09,1,False,baja al azar
+897,2026-09-19,1,True,baja al azar
+898,2026-12-11,2,True,baja al azar
+899,2025-12-30,1,False,baja al azar
+900,2025-09-03,1,False,baja al azar
+901,2025-06-25,1,False,baja al azar
+902,2026-04-02,2,True,baja al azar
+903,2026-09-10,1,True,baja al azar
+904,2026-11-19,1,True,baja al azar
+905,2025-07-08,2,False,baja al azar
+906,2025-06-04,2,False,baja al azar
+907,2025-06-28,1,False,baja al azar
+908,2025-04-30,2,False,baja al azar
+909,2025-03-21,1,False,baja al azar
+910,2025-05-19,1,False,baja al azar
+911,2026-09-29,2,True,baja al azar
+912,2026-11-16,1,True,baja al azar
+913,2026-09-19,1,True,baja al azar
+914,2025-04-04,1,False,baja al azar
+915,2025-11-24,2,False,baja al azar
+916,2026-11-28,1,True,baja al azar
+917,2026-12-02,1,True,baja al azar
+918,2025-07-22,1,False,baja al azar
+919,2025-04-02,1,False,baja al azar
+920,2026-06-01,1,True,baja al azar
+921,2026-10-08,1,True,baja al azar
+922,2025-12-17,1,False,baja al azar
+923,2025-06-25,1,False,baja al azar
+924,2026-06-11,1,True,baja al azar
+925,2025-03-06,1,False,baja al azar
+926,2026-04-16,1,True,baja al azar
+927,2026-06-19,1,True,baja al azar
+928,2025-05-31,1,False,baja al azar
+929,2026-06-03,1,True,baja al azar
+930,2025-01-09,2,False,baja al azar
+931,2025-04-28,1,False,baja al azar
+932,2026-03-30,1,True,baja al azar
+933,2026-09-19,1,True,baja al azar
+934,2025-01-15,1,False,baja al azar
+935,2026-01-10,1,False,baja al azar
+936,2026-05-07,1,True,baja al azar
+937,2026-10-26,1,True,baja al azar
+938,2026-09-20,1,True,baja al azar
+939,2025-05-23,1,False,baja al azar
+940,2026-12-02,1,True,baja al azar
+941,2026-11-12,1,True,baja al azar
+942,2025-04-03,2,False,baja al azar
+943,2026-06-26,1,True,baja al azar
+944,2025-02-06,2,False,baja al azar
+945,2026-02-22,1,True,baja al azar
+946,2025-11-08,1,False,baja al azar
+947,2025-09-25,2,False,baja al azar
+948,2025-10-06,1,False,baja al azar
+949,2025-03-25,1,False,baja al azar
+950,2026-09-16,2,True,baja al azar
 951,2026-11-21,1,True,baja al azar

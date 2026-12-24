@@ -32,29 +32,29 @@ We chose data that already exists because the change already happened. If we did
 
 The biggest limitation is that we don't have a control group. Ads arrived in different countries at different times and the dataset doesn't say where each person is from, so some of the reviews in our "after" group are from people who hadn't seen an ad yet. That would make the change look smaller than it is. Other things also happened that year. On February 28, uninstalls in the U.S. went up 295% in 1 day after OpenAI's deal with the Department of Defense (Perez, 2026b), so we'll run everything again without the reviews from February 28 to March 18. Either way, what we find will be an association and not proof that the ads caused it. For that, OpenAI would have to choose at random which Go users see ads and compare how many cancel.
 
-With this many reviews almost any difference comes out significant, so we'll report the effect size next to every *p* value. In our first count it was very small (phi = .02). There's also something the reviews can't show, which is that Tang et al. (2025) tested ads inside a chatbot with 179 people and they had trouble noticing the ads. So if few people complain, it doesn't necessarily mean that they accepted them.
+With this many reviews almost any difference comes out significant, so we'll report the effect size next to every *p* value. In our first count it was very small (phi = .02). There's also something the reviews can't show, which is that Tang et al. (2025) tested ads inside a chatbot with 179 people and they had trouble noticing the ads. So if few people complain, it doesn't mean they accepted them.
 
-The reviews are public, but like you said in class, public is not consent. The dataset comes with usernames, so we took them out before doing anything else, and in the report we'll paraphrase the reviews so nobody can search for one and find the person.
+The reviews are public, but like you said in class, public is not consent. We took out the usernames before doing anything else, and in the report we'll paraphrase the reviews so nobody can be found.
 
 ## Sampling Plan
 
 Our target population is people who use ChatGPT on Android and leave reviews in Google Play, which isn't the same as everyone who uses ChatGPT. Hu et al. (2017) explain that people with very good or very bad experiences are more likely to write a review, so the ones in the middle are missing. We'll use reviews from January 2025 to December 23, 2026, that have at least 5 words, because many of the shorter ones only say things like "good". After taking out the repeated ones we have 260,002 reviews, with 188,965 from before the ads and 71,037 from after.
 
-From those we'll read 951 by hand. The first 551 are all the reviews that mention ads, so there we don't need to sample. The other 400 are low star reviews that don't mention ads, chosen at random with 200 from before and 200 from after, to see what people complain about instead and to check if our keywords missed someone. With 200 in each period the margin of error is about 7 points, which is enough to see the main complaints but not small differences between them. We don't need to recruit anyone since the reviews are already there, and in our opinion this fits the objectives better than 1 big random sample, because ads are so rare that we would almost not find them.
+From those we'll code 951. The first 551 are all the reviews that mention ads, and we'll read every one ourselves because H1 and H2 depend on them. The other 400 are low star reviews that don't mention ads, chosen at random with 200 from before and 200 from after, to see what people complain about instead and to check if our keywords missed someone. With 200 in each period the margin of error is about 7 points, so we'll see the main complaints but not small differences. We don't need to recruit anyone since the reviews already exist, and in our opinion this works better than 1 big random sample, because so few reviews mention ads.
 
 ## Research Instruments
 
 Our instrument is a coding framework, and the full draft is in Appendix A. For each review we write down what it says about ads, if the person says they pay, what the main complaint is, what emotion they show and if they say they're leaving. The 1st code answers H1 and H2, and the 2nd one tells us about Go. Then we'll look at which codes show up together, for example if the people who pay and see ads are also the ones who say they feel cheated.
 
-Whoever is coding only sees the text, without the date or the stars, so they can't guess if the review is from before or after the ads. First, 2 of us will code the same 100 reviews separately and we'll measure how much we agree with Cohen's kappa. If it's under .70 we'll fix the definitions and do it again before coding the rest.
+Whoever is coding only sees the text, without the date or the stars, so they can't guess if it's from before or after the ads. First, 2 of us will code the same 100 reviews separately and we'll measure how much we agree with Cohen's kappa. If it's under .70 we'll fix the definitions and do it again before coding the rest. An AI will also code all 951 with the same rules, and we'll use it for 300 of the random reviews only if it agrees with us on the other 100.
 
 ## Project Timeline
 
 | Milestone | What we'll do | Finished when |
 |---|---|---|
 | Research preparation | Choose the topic, check the dataset and find the sources | You approve this plan or tell us what to change |
-| Instrument development | Test the coding framework with 100 reviews | 2 people agree (kappa of at least .70) |
-| Data collection | Code the 951 reviews by hand | Every review has its 5 codes |
+| Instrument development | Test the coding framework with 100 reviews | 2 people agree (kappa of .70) |
+| Data collection | Code 651 reviews by hand, 300 with AI | Every review has its 5 codes |
 | Data analysis | Chi-square for H1 and H2, with and without the repeated reviews | Another person on the team gets the same numbers |
 | Report preparation | Write the report and make the charts | Your feedback is in it |
 | Final presentation preparation | Make the slides and practice questions | The 4 of us can answer about any part, before January 4 |
