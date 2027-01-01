@@ -1,4 +1,4 @@
-"""Analisis final (tarea M5). Sigue analisis/plan-de-analisis.md.
+"""Analisis final (tareas M5 y M7). Sigue analisis/plan-de-analisis.md.
 
 Uso:  python analisis/analisis.py data/raw/chatgpt_reviews.csv
 Necesita: pandas y matplotlib.
@@ -7,7 +7,7 @@ Lee en analisis/clasificacion/:
   mark.csv, nessim.csv   las 1,105 de Claude y las 1,105 de ChatGPT
   tercer_ai.csv          lo que dijo Gemini en las que no coincidieron
   frases-agosto.csv      las 10 frases repetidas que hablan de anuncios
-Crea en analisis/: desacuerdos.csv, resultados.md y 3 graficos en graficos/,
+Crea en analisis/: desacuerdos.csv, resultados.md y 4 graficos en graficos/,
 y clasificacion/final.csv con el codigo final de cada resena.
 """
 import argparse, json, re, sys
@@ -190,12 +190,72 @@ def chicas(x): return [c for c in x.index if c != "other" and min(x.loc[c].sum()
 unir = chicas(t); u = t.drop(index=unir)
 if unir: u.loc["other"] = t.loc[unir].sum() + (t.loc["other"] if "other" in t.index else 0)
 R += ["## De qué se quejan (reseñas bajas al azar)", "",
-      f"{len(azar)} reseñas: {int((~azar.despues).sum())} antes y {int(azar.despues.sum())} después. Se quitaron {sin_entender} con `cant_tell`.", "", "| Queja | Antes | Después |", "|---|---|---|"]
-R += [f"| {NOMBRE[c]} | {pct(int(t[False][c]), int(t[False].sum()))} | {pct(int(t[True][c]), int(t[True].sum()))} |" for c in t.index]
+      f"{len(azar)} reseñas: {int((~azar.despues).sum())} antes y {int(azar.despues.sum())} después. Se quitaron {sin_entender} con `cant_tell`.", "", "| Queja | Antes | Después | Diferencia |", "|---|---|---|---|"]
+R += [f"| {NOMBRE[c]} | {pct(int(t[False][c]), int(t[False].sum()))} | {pct(int(t[True][c]), int(t[True].sum()))} | {puntos(int(t[False][c]), int(t[False].sum()), int(t[True][c]), int(t[True].sum()))} |" for c in t.index]
 R += ["", f"- {texto_chi(chi2(u.values.tolist()) if len(u) > 1 else None)}",
       f"- Se unieron con Other para la prueba: {', '.join(NOMBRE[c] for c in unir) or 'ninguna'}.", ""]
 
-# 7. Revisar que aguante
+# 7. Emociones, y estrellas contra texto (M7)
+EMO = {"angry": "Angry", "disappointed": "Disappointed", "cheated": "Cheated", "worried": "Worried", "happy": "Happy", "none": "No clear emotion"}
+MALAS = ["angry", "disappointed", "cheated", "worried"]
+def emociones(cod, solo=lambda x: x.baja):
+    """Emocion de las quejas de anuncios y de las otras quejas (al azar), las 2 con 1 o 2 estrellas"""
+    x = cod.join(clave); x = x[solo(x) & x.baja]
+    de_ads = x[x.index.isin(ANUNCIOS) & (x.ads == "complains")]
+    otras = x[x.index.isin(AL_AZAR) & ~x.complaint.isin(["ads", "none", "cant_tell"])]
+    k = pd.DataFrame({n: y.emotion.value_counts() for n, y in (("ads", de_ads), ("otras", otras))})
+    return k.reindex([*EMO, "cant_tell"]).fillna(0).astype(int)
+def prueba_emo(k):
+    """Une las emociones con menos de 5 casos esperados en una sola, 'otra'"""
+    k = k.drop("cant_tell"); k = k[k.sum(axis=1) > 0]
+    chicas_ = [c for c in k.index if min(k.loc[c].sum() * k[g].sum() / k.values.sum() for g in k) < 5]
+    u = k.drop(index=chicas_)
+    if chicas_: u.loc["otra"] = k.loc[chicas_].sum()
+    return chi2(u.values.tolist()), chicas_
+emo = emociones(final); (pe, juntas), ne = prueba_emo(emo), emo.drop("cant_tell").sum()
+enojo = lambda k: (int(k.ads["angry"]), int(k.ads.drop("cant_tell").sum()), int(k.otras["angry"]), int(k.otras.drop("cant_tell").sum()))
+eno = enojo(emo)
+R += ["## Emociones: quejas de anuncios contra las otras quejas (M7)", "",
+      f"Las 2 columnas son reseñas de 1 y 2 estrellas. Quejas de anuncios: las {len(queja)} de H1. Otras quejas: las {int(emo.otras.sum())} de las 400 al azar que se quejan de otra cosa. Se quitaron {int(emo.ads['cant_tell'])} y {int(emo.otras['cant_tell'])} con `cant_tell`.", "",
+      "| Emoción | Quejas de anuncios | Otras quejas |", "|---|---|---|"]
+R += [f"| {c} | {pct(int(emo.ads[c]), int(ne.ads))} | {pct(int(emo.otras[c]), int(ne.otras))} |" for c in EMO]
+R += ["", f"- {texto_chi(pe)}. Para la prueba se juntaron {', '.join(f'`{c}`' for c in juntas)}, porque se esperaban menos de 5 casos.",
+      f"- **Las quejas de anuncios suenan más enojadas:** {pct(eno[0], eno[1])} contra {pct(eno[2], eno[3])}. Diferencia: {puntos(eno[2], eno[3], eno[0], eno[1])}.",
+      "- En las otras quejas lo más común es `disappointed`.", "",
+      "| Prueba | Enojo en quejas de anuncios | Enojo en otras quejas | Chi-square de todas las emociones |", "|---|---|---|---|"]
+for nombre, cod, solo in (("Resultado principal", final, lambda x: x.baja), ("Solo los códigos de Claude", claude, lambda x: x.baja), ("Solo los códigos de ChatGPT", chatgpt, lambda x: x.baja),
+                          ("Solo las de 1 estrella", final, lambda x: x.score == 1), ("Solo después del 9 de febrero", final, lambda x: x.despues)):
+    k = emociones(cod, solo); x = enojo(k)
+    R.append(f"| {nombre} | {pct(x[0], x[1])} | {pct(x[2], x[3])} | {texto_chi(prueba_emo(k)[0])} |")
+R += ["", f"`emotion` es el código donde los 2 AIs menos coincidieron (kappa {K['emotion']:.2f}). Comparar los 2 grupos no dice por qué la gente está enojada.", ""]
+
+grupo = lambda x: [int((x.score <= 2).sum()), int((x.score == 3).sum()), int((x.score >= 4).sum())]
+R += ["## Cuando las estrellas y el texto no dicen lo mismo (M7)", "",
+      "| Lo que dice el texto | 1 o 2 estrellas | 3 estrellas | 4 o 5 estrellas |", "|---|---|---|---|"]
+filas_est = [("Se queja de anuncios", anun[anun.ads == "complains"]), ("Celebra que no hay anuncios", anun[anun.ads == "praises_none"]),
+             ("Suena molesto (las 705 con palabras de anuncios)", anun[anun.emotion.isin(MALAS)]), ("Suena contento (las 705 con palabras de anuncios)", anun[anun.emotion == "happy"])]
+for nombre, x in filas_est:
+    R.append(f"| {nombre} | " + " | ".join(pct(v, len(x)) for v in grupo(x)) + " |")
+def alta(k):
+    x = anun[(anun.ads == "complains") & (anun.despues == k)]; return int((x.score >= 4).sum()), len(x)
+qa = grupo(anun[anun.ads == "complains"]); fel = int((d.loc[AL_AZAR].emotion == "happy").sum())
+R += ["", f"- **{pct(qa[2], sum(qa))} de las quejas de anuncios vienen con 4 o 5 estrellas.** Quien solo mira las reseñas bajas no las ve. H1 tampoco las cuenta, porque el plan solo usa las de 1 y 2 estrellas. Antes del 9 de febrero eran {pct(*alta(False))} y después, {pct(*alta(True))}.",
+      f"- Al revés también pasa: {pct(fel, 400)} de las reseñas bajas al azar suenan contentas.",
+      "- Las filas no se suman, porque una reseña puede estar en 2. Las 705 no son una muestra de todas las reseñas, así que estos porcentajes solo hablan de las que mencionan anuncios.", ""]
+
+def neto(x):
+    """Positivas menos negativas entre el total, con su intervalo de 95%"""
+    n, p, q = len(x), (x.ads == "praises_none").mean(), (x.ads == "complains").mean()
+    return p - q, 1.96 * sqrt((p + q - (p - q) ** 2) / n), n
+hab = anun[anun.ads.isin(["complains", "praises_none", "would_accept"])]
+n1, n2 = neto(hab[~hab.despues]), neto(hab[hab.despues]); ee = sqrt(n1[1] ** 2 + n2[1] ** 2)
+R += ["## Sentimiento neto sobre los anuncios", "",
+      "Como en clase: positivas menos negativas, entre el total. Positiva es celebrar que no hay anuncios, negativa es quejarse y neutral es aceptarlos.", "",
+      "| | Antes | Después |", "|---|---|---|",
+      f"| Sentimiento neto | {100 * n1[0]:+.0f} (n = {n1[2]}) | {100 * n2[0]:+.0f} (n = {n2[2]}) |", "",
+      f"- Cambio: {100 * (n2[0] - n1[0]):+.0f} puntos (intervalo de 95%: {100 * (n2[0] - n1[0] - ee):+.0f} a {100 * (n2[0] - n1[0] + ee):+.0f}). Usa las mismas reseñas que H2, así que es otra forma de ver lo mismo y no una prueba nueva.", ""]
+
+# 8. Revisar que aguante
 filas = []
 def fila(nombre, q, n1, n2, extra=(0, 0)):
     x, y = cuenta(q); x += extra[0]; y += extra[1]
@@ -225,25 +285,40 @@ perdidas = final.ads[AL_AZAR]; perdidas = perdidas[~perdidas.isin(["not_mentione
 R += ["", "### Lo que las palabras clave no encontraron", "",
       f"En las 400 al azar, {len(perdidas)} habla{"n" * (len(perdidas) != 1)} de anuncios sin usar nuestras palabras clave" + (f": {', '.join(f'la {i} (`{v}`)' for i, v in perdidas.items())}." if len(perdidas) else "."), "",
       f"No se entendieron {int((final.ads == 'cant_tell').sum())} de las 1,105 en `ads`."]
+def menor(tabla):
+    f, c = [sum(r) for r in tabla], [sum(r) for r in zip(*tabla)]
+    return min(x * y for x in f for y in c) / sum(f)
+R += ["", "### La muestra", "",
+      "- **Población:** la gente que reseña ChatGPT en Android. **Marco:** la base de Kaggle, que no trae todas las reseñas. Quien escribe lo decide solo, así que esto no representa a todos los usuarios.",
+      f"- **Las {len(anun)} con palabras de anuncios** son todas las que encontramos, no una muestra. Por eso H1 puede usar como total todas las reseñas bajas.",
+      f"- **Las 400 al azar** están repartidas igual: 200 de antes y 200 de después, para que los 2 periodos pesen lo mismo. Con 200 por grupo, cada porcentaje tiene un margen de hasta {196 * sqrt(.25 / 200):.1f} puntos.",
+      "- Tener más reseñas no arregla una base mala. Con más de un millón, el resultado salía mal hasta quitar las repetidas de agosto."]
+R += ["", "### Casos esperados en cada prueba", "", "La regla de la clase: ninguna celda por debajo de 1 y no más del 20% por debajo de 5.", "",
+      "| Prueba | La celda más pequeña esperaba |", "|---|---|",
+      f"| H1 sin repetidas | {menor([[a, N1 - a], [b, N2 - b]]):.1f} |", f"| H1 con repetidas | {menor([[a_rep, T1 - a_rep], [b_rep, T2 - b_rep]]):.1f} |",
+      f"| H2 | {menor([[h[0][0], h[0][1] - h[0][0]], [h[1][0], h[1][1] - h[1][0]]]):.1f} |", f"| De qué se quejan | {menor(u.values.tolist()):.1f} |",
+      f"| Emociones | {menor([[*emo.ads[[c for c in EMO if c not in juntas]], emo.ads[juntas].sum()], [*emo.otras[[c for c in EMO if c not in juntas]], emo.otras[juntas].sum()]]):.1f} |"]
 veces = (b / N2) / (a / N1)
 RES = ["# Resultados", "", "## Resumen",
-       "- Tarea: M5, análisis final.",
+       "- Tarea: M5, análisis final, y M7, emociones y estrellas contra texto.",
        f"- **H1 se cumple, pero es muy poco.** Las quejas de anuncios pasaron de {pct(a, N1)} a {pct(b, N2)} de las reseñas de 1 y 2 estrellas. Es {veces:.1f} veces lo de antes, y siguen siendo menos de 1 de cada 200.",
        f"- **H2 se cumple.** De las que hablan de anuncios en ChatGPT, celebraban que no hay {pct(*h[0])} y ahora {pct(*h[1])}.",
        f"- **RQ1:** si no se quitan las repetidas de agosto, el resultado de después sube de {100 * b / N2:.2f}% a {100 * b_rep / T2:.2f}%. Cambia la conclusión.",
+       f"- **Emociones (M7):** suenan enojadas {pct(eno[0], eno[1])} de las quejas de anuncios y {pct(eno[2], eno[3])} de las otras quejas. Además, {qa[2]} de las {sum(qa)} quejas de anuncios venían con 4 o 5 estrellas.",
        f"- De dónde sale: los códigos de Claude y ChatGPT (kappa de `ads` {K['ads']:.2f}), con Gemini en las {des.id.nunique()} reseñas donde no coincidieron.",
-       "- Cómo lo revisé: otro código, escrito aparte, da los mismos números en H1, H2, RQ1, las quejas al azar y el kappa. H1 y H2 aguantan todas las pruebas de abajo.",
+       "- Cómo lo revisé: otro código, escrito aparte, da los mismos números en H1, H2, RQ1, las quejas al azar, las emociones y el kappa. H1 y H2 aguantan todas las pruebas de abajo.",
        f"- Qué NO pude confirmar: que los anuncios lo causaron, porque no hay grupo de control. Ninguna persona comprobó a los AIs. Hay {a} quejas de antes del 9 de febrero, cuando oficialmente no había anuncios: unas hablan del aviso de enero y en otras no se sabe qué vieron.",
        "- Decisión que necesito de Jaime: ninguna.", "",
        "Lo saca `analisis/analisis.py`. Asociación no es causa.", ""]
 (SALIDA / "analisis/graficos").mkdir(parents=True, exist_ok=True)
 (SALIDA / "analisis/resultados.md").write_text("\n".join(RES + R) + "\n", encoding="utf-8")
 
-# 8. Graficos, en ingles
+# 9. Graficos, en ingles
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-AZUL, NARANJA, TINTA, GRIS, LINEA = "#257de0", "#f47230", "#191919", "#666666", "#e4e4e4"
+# azul de ChatGPT y gris para las repetidas, como en slides/guia.md
+AZUL, CLARO, REPE, TINTA, GRIS = "#2E5EA0", "#A3BDDF", "#8C8C8C", "#191919", "#666666"
 plt.rcParams.update({"font.family": ["Times New Roman", "DejaVu Serif"], "font.size": 12, "text.color": TINTA,
                      "axes.labelcolor": GRIS, "xtick.color": TINTA, "ytick.color": TINTA})
 
@@ -254,15 +329,15 @@ def guardar(fig, ax, nombre):
 
 fig, ax = plt.subplots(figsize=(6.5, 3.6))
 v = [100 * a / N1, 100 * b / N2, 100 * b_rep / T2]
-ax.bar(range(3), v, width=.4, color=[AZUL, AZUL, NARANJA])
+ax.bar(range(3), v, width=.4, color=[CLARO, AZUL, REPE])
 for i, x in enumerate(v): ax.annotate(f"{x:.2f}%", (i, x), (0, 5), textcoords="offset points", ha="center", weight="bold")
 ax.set_xticks(range(3), [f"Before ads\n({a} of {N1:,})", f"After ads\n({b} of {N2:,})", f"After ads, with\nrepeated reviews\n({b_rep} of {T2:,})"])
 ax.set_ylim(0, max(v) * 1.18); ax.set_yticks([]); ax.set_ylabel("Low star reviews that\ncomplain about ads")
 guardar(fig, ax, "quejas-de-anuncios.png")
 
-def pares(etiquetas, x, y, nx, ny, nombre, xlabel):
+def pares(etiquetas, x, y, nx, ny, nombre, xlabel, grupos=("Before ads", "After ads"), colores=(CLARO, AZUL)):
     fig, ax = plt.subplots(figsize=(6.5, .62 * len(etiquetas) + 1.2))
-    for k, (vals, color, lab) in enumerate(((x, AZUL, f"Before ads (n = {nx:,})"), (y, NARANJA, f"After ads (n = {ny:,})"))):
+    for k, (vals, color, lab) in enumerate(((x, colores[0], f"{grupos[0]} (n = {nx:,})"), (y, colores[1], f"{grupos[1]} (n = {ny:,})"))):
         pos = [i + (k - .5) * .36 for i in range(len(etiquetas))]
         ax.barh(pos, vals, height=.32, color=color, label=lab)
         for q, w in zip(pos, vals): ax.annotate(f"{w:.1f}%", (w, q), (4, 0), textcoords="offset points", va="center", size=11)
@@ -280,4 +355,7 @@ s = t.loc[t.sum(axis=1).sort_values(ascending=False).index]
 s = s.loc[[c for c in s.index if c not in ("other", "none")] + [c for c in ("other", "none") if c in s.index]]
 pares([NOMBRE[c] for c in s.index], *[(100 * s[k] / s[k].sum()).tolist() for k in (False, True)], int(s[False].sum()), int(s[True].sum()),
       "de-que-se-quejan.png", "Share of the low star reviews chosen at random")
+oe = [*sorted((c for c in EMO if c != "none"), key=lambda c: -emo.ads[c]), "none"]
+pares([EMO[c] for c in oe], *[[100 * emo[g][c] / ne[g] for c in oe] for g in ("ads", "otras")], int(ne.ads), int(ne.otras),
+      "emociones.png", "Share of the low star complaints", ("About ads", "About something else"), (AZUL, CLARO))
 print("Listo:", SALIDA / "analisis/resultados.md")
