@@ -18,9 +18,9 @@ El archivo original trae nombres de usuario y pesa más de 160 MB, así que **no
 
 ## Cómo volver a correr todo
 
-1. Baja el ZIP de Kaggle (pide cuenta gratis) y descomprímelo.
+1. Baja el ZIP de Kaggle, **versión 814**, y descomprímelo: [descarga directa](https://www.kaggle.com/api/v1/datasets/download/ashishkumarak/chatgpt-reviews-daily-updated?datasetVersionNumber=814).
 2. Pon `chatgpt_reviews.csv` en `data/raw/`. Git ignora esa carpeta.
 3. `pip install pandas`
 4. `python analisis/piloto.py data/raw/chatgpt_reviews.csv`
 
-Tarda unos segundos. Si bajas una versión más nueva, algún número puede cambiar un poco.
+Tarda unos segundos. La base cambia cada día. Con la del 1 de enero de 2027 faltan 17 reseñas bajas, y `analisis.py` se detiene y avisa.

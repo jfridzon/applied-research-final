@@ -45,7 +45,7 @@ Si lo que necesitas está en un pull request abierto, usa esa rama. No esperes e
 - [ ] **M6. Comprobar la comparación con otra app.** Saca los números de H9 con tu propio código, sin mirar el de Henry, y revisa que la conclusión no diga más de lo que dan los datos. _Necesita H9._
   - Entrega: `analisis/otra-app-verificacion.md`
 
-- [ ] **M7. Emociones y sentimiento.** Con `emotion` de `analisis/clasificacion/final.csv`: qué emoción muestran las quejas de anuncios comparadas con las otras quejas, y cuántas veces las estrellas y el texto no dicen lo mismo. Tabla cruzada y chi-square si hay casos suficientes. Si son pocos, solo se describe.
+- [x] **M7. Emociones y sentimiento.** (Mark: las quejas de anuncios suenan más enojadas, y 33 de 130 venían con 4 o 5 estrellas. Está en `analisis/resultados.md`) Con `emotion` de `analisis/clasificacion/final.csv`: qué emoción muestran las quejas de anuncios comparadas con las otras quejas, y cuántas veces las estrellas y el texto no dicen lo mismo. Tabla cruzada y chi-square si hay casos suficientes. Si son pocos, solo se describe.
   - Entrega: se agrega a `analisis/resultados.md`, con 1 gráfico en `analisis/graficos/`
 
 ## Nessim: fuentes y reporte
